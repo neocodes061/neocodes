@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neocodeslaunch.in/sitemap.xml
