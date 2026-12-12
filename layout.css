@@ -320,7 +320,6 @@ footer {
 }
 
 footer p { font-size: 0.82rem; color: var(--muted); }
-.footer-links { font-size: 0.78rem; }
 
 /* =============================================
    RESPONSIVE
@@ -362,10 +361,7 @@ footer p { font-size: 0.82rem; color: var(--muted); }
   nav     { padding: 1rem 5%; }
   section { padding: 4rem 5%; }
   .hero   { padding: 7rem 5% 4rem; }
-  footer  { padding: 1.2rem 5%; flex-direction: column; gap: 0.55rem; }
+  footer  { padding: 1.25rem 5%; flex-direction: column; gap: 0.6rem; }
   footer .logo { gap: 0.45rem; font-size: 1.05rem; }
   footer .logo-mark { width: 32px; height: 32px; flex-basis: 32px; }
-  footer p { font-size: 0.74rem; line-height: 1.35; }
-  footer .footer-links { font-size: 0.7rem; }
-  body    { padding-bottom: 0; }
 }
