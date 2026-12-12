@@ -949,26 +949,32 @@ textarea { resize: vertical; min-height: 100px; }
   align-items: center;
   gap: 0.55rem;
   padding: 0.8rem 1.1rem;
-  background: linear-gradient(135deg, #25d366 0%, #20bd5a 100%);
+  background: var(--accent);
   border: 0;
-  border-radius: 999px;
+  border-radius: 8px;
   cursor: pointer;
   text-decoration: none;
-  color: var(--white);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: var(--dark);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
   max-width: none;
   white-space: nowrap;
 }
 
 .sticky-wa:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35);
+  box-shadow: 0 12px 30px rgba(232, 255, 71, 0.28);
 }
 
 .sticky-wa:focus-visible {
-  outline: 3px solid var(--white);
+  outline: 3px solid var(--dark);
   outline-offset: 3px;
+}
+
+.sticky-wa.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
 }
 
 .sticky-wa-icon {

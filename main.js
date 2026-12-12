@@ -199,6 +199,15 @@ document.querySelectorAll('[data-whatsapp-link]').forEach((link) => {
   link.rel = 'noopener noreferrer';
 });
 
+const stickyEnquiry = document.querySelector('.sticky-wa');
+const siteFooter = document.querySelector('footer');
+if (stickyEnquiry && siteFooter) {
+  const footerObserver = new IntersectionObserver(([entry]) => {
+    stickyEnquiry.classList.toggle('is-hidden', entry.isIntersecting);
+  });
+  footerObserver.observe(siteFooter);
+}
+
 // --- Contact form → WhatsApp ---
 const form = document.getElementById('contactForm');
 
