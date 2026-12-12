@@ -3,28 +3,204 @@
    NeoCodes Launch
 ============================================= */
 
-const WA_NUMBER = '919831756788';
+const pricingConfig = window.PRICING_CONFIG;
+const currency = pricingConfig.currency;
+const formatPrice = (amount) => `${currency}${amount.toLocaleString('en-IN')}`;
+
+function createTextElement(tagName, className, text) {
+  const element = document.createElement(tagName);
+  if (className) element.className = className;
+  element.textContent = text;
+  return element;
+}
+
+function createWhatsAppUrl(message) {
+  return `https://wa.me/${pricingConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+function renderPricingCards() {
+  const container = document.getElementById('pricingCards');
+  if (!container || !pricingConfig) return;
+
+  container.replaceChildren();
+  pricingConfig.packages.forEach((pkg) => {
+    const card = document.createElement('article');
+    card.className = `pricing-card${pkg.popular ? ' featured' : ''}`;
+    if (pkg.badge) card.append(createTextElement('div', 'badge', pkg.badge));
+    card.append(
+      createTextElement('div', 'tier-name', pkg.name),
+      createTextElement('p', 'package-best', pkg.tagline)
+    );
+
+    const price = document.createElement('div');
+    price.className = 'price';
+    const original = document.createElement('s');
+    original.className = 'original-price';
+    original.textContent = formatPrice(pkg.originalPrice);
+    price.append(original, document.createTextNode(' '),
+      createTextElement('strong', 'offer-price', formatPrice(pkg.offerPrice)));
+    card.append(price, createTextElement('div', 'price-note', `One-time · Delivery in ${pkg.deliveryDays}`));
+    card.append(createTextElement('div', 'price-divider'));
+
+    const features = document.createElement('ul');
+    features.className = 'feature-list';
+    pkg.features.forEach((feature) => features.append(createTextElement('li', '', feature)));
+    card.append(features);
+
+    if (pkg.excluded?.length) {
+      const excluded = document.createElement('ul');
+      excluded.className = 'feature-list excluded-list';
+      pkg.excluded.forEach((item) => excluded.append(createTextElement('li', '', item)));
+      card.append(excluded);
+    }
+
+    if (pkg.optionalAddonsNote) {
+      card.append(createTextElement('p', 'optional-addons-note', pkg.optionalAddonsNote));
+    }
+
+    const cta = createTextElement('a', 'btn-tier', pkg.ctaText);
+    cta.href = createWhatsAppUrl(`Hi NeoCodes Launch! I’d like to claim the ${pkg.name} package at ${formatPrice(pkg.offerPrice)}.`);
+    cta.target = '_blank';
+    cta.rel = 'noopener noreferrer';
+    card.append(cta);
+    container.append(card);
+  });
+}
+
+function setupPackageSelection() {
+  const select = document.getElementById('package');
+  if (!select || !pricingConfig) return;
+  const notSureOption = select.querySelector('option[value="not_sure"]');
+  select.replaceChildren(createTextElement('option', '', 'Select a tier'));
+  select.firstElementChild.value = '';
+  select.firstElementChild.disabled = true;
+  select.firstElementChild.selected = true;
+  pricingConfig.packages.forEach((pkg) => {
+    const option = createTextElement('option', '', `${pkg.name} — ${formatPrice(pkg.offerPrice)}`);
+    option.value = pkg.id;
+    select.append(option);
+  });
+  if (notSureOption) select.append(notSureOption);
+
+  const packageParam = new URLSearchParams(window.location.search).get('package');
+  const legacyIds = { Launch: 'starter', Business: 'growth', Custom: 'custom' };
+  if (packageParam) {
+    const packageId = legacyIds[packageParam] || packageParam;
+    select.value = pricingConfig.packages.some((pkg) => pkg.id === packageId) ? packageId : '';
+  }
+}
+
+function renderPricingDetailPage() {
+  const switcher = document.getElementById('packageSwitcher');
+  const detailList = document.getElementById('packageDetailsList');
+  const card = document.getElementById('breakdownCard');
+  if (!switcher || !detailList || !card || !pricingConfig) return;
+
+  switcher.replaceChildren();
+  detailList.replaceChildren();
+  pricingConfig.packages.forEach((pkg, index) => {
+    const link = document.createElement('a');
+    link.href = `#${pkg.id}-details`;
+    link.dataset.package = pkg.id;
+    if (index === 0) link.classList.add('active');
+    const packageName = createTextElement('span', '', pkg.name);
+    if (pkg.popular) packageName.append(createTextElement('em', '', 'Popular'));
+    link.append(packageName,
+      createTextElement('strong', '', formatPrice(pkg.offerPrice)),
+      createTextElement('small', '', `Delivery · ${pkg.deliveryDays}`));
+    switcher.append(link);
+
+    const section = document.createElement('section');
+    section.id = `${pkg.id}-details`;
+    const heading = document.createElement('div');
+    heading.className = 'detail-heading';
+    const headingCopy = document.createElement('div');
+    headingCopy.append(createTextElement('div', 'section-tag', pkg.name),
+      createTextElement('h2', '', pkg.tagline));
+    const price = document.createElement('strong');
+    price.append(createTextElement('s', 'detail-original-price', formatPrice(pkg.originalPrice)),
+      document.createTextNode(' '), document.createTextNode(formatPrice(pkg.offerPrice)));
+    heading.append(headingCopy, price);
+    section.append(heading);
+
+    const columns = document.createElement('div');
+    columns.className = 'detail-columns';
+    const included = document.createElement('div');
+    included.append(createTextElement('h3', '', 'What you get'));
+    const featureList = document.createElement('ul');
+    pkg.features.forEach((feature) => featureList.append(createTextElement('li', '', feature)));
+    included.append(featureList);
+    const excluded = document.createElement('div');
+    excluded.append(createTextElement('h3', '', pkg.excluded?.length ? 'Not included' : 'Delivery'));
+    const excludedList = document.createElement('ul');
+    (pkg.excluded?.length ? pkg.excluded : [`Estimated delivery: ${pkg.deliveryDays}`])
+      .forEach((feature) => excludedList.append(createTextElement('li', '', feature)));
+    excluded.append(excludedList);
+    columns.append(included, excluded);
+    section.append(columns);
+    if (pkg.optionalAddonsNote) {
+      section.append(createTextElement('p', 'detail-note', pkg.optionalAddonsNote));
+    }
+    detailList.append(section);
+  });
+
+  const customLink = document.createElement('a');
+  customLink.href = '#lets-talk';
+  customLink.className = 'package-custom-link';
+  customLink.textContent = 'Need a custom build? Create a live estimate →';
+  switcher.append(customLink);
+
+  const updateBreakdown = (pkg) => {
+    document.getElementById('breakdownName').textContent = pkg.name;
+    document.getElementById('breakdownPrice').textContent = formatPrice(pkg.offerPrice);
+    document.getElementById('breakdownScope').textContent = pkg.tagline;
+    document.getElementById('breakdownTimeline').textContent = pkg.deliveryDays;
+    document.querySelectorAll('.package-switcher [data-package]').forEach((link) => {
+      link.classList.toggle('active', link.dataset.package === pkg.id);
+    });
+    const action = document.getElementById('breakdownAction');
+    action.href = createWhatsAppUrl(`Hi NeoCodes Launch! I’m interested in the ${pkg.name} package at ${formatPrice(pkg.offerPrice)}.`);
+    action.target = '_blank';
+    action.rel = 'noopener noreferrer';
+    action.textContent = pkg.ctaText;
+  };
+
+  const sections = Array.from(detailList.querySelectorAll('section'));
+  const updateFromScroll = () => {
+    const marker = window.scrollY + window.innerHeight * 0.35;
+    const active = sections.reduce((current, section) =>
+      section.offsetTop <= marker ? section : current, sections[0]);
+    if (active) {
+      updateBreakdown(pricingConfig.packages.find((pkg) => `${pkg.id}-details` === active.id));
+    }
+  };
+  switcher.querySelectorAll('[data-package]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const pkg = pricingConfig.packages.find((item) => item.id === link.dataset.package);
+      if (pkg) updateBreakdown(pkg);
+    });
+  });
+  window.addEventListener('scroll', updateFromScroll, { passive: true });
+  updateBreakdown(pricingConfig.packages[0]);
+  updateFromScroll();
+}
+
+renderPricingCards();
+setupPackageSelection();
+renderPricingDetailPage();
+
+document.querySelectorAll('[data-starter-price]').forEach((element) => {
+  const starter = pricingConfig?.packages.find((pkg) => pkg.id === 'starter');
+  if (starter) element.textContent = formatPrice(starter.offerPrice);
+});
+document.querySelectorAll('[data-whatsapp-link]').forEach((link) => {
+  link.href = createWhatsAppUrl('Hi, I’m interested in a website for my business.');
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+});
 
 // --- Contact form → WhatsApp ---
 const form = document.getElementById('contactForm');
-
-const packageParam = new URLSearchParams(window.location.search).get('package');
-const packageSelect = document.getElementById('package');
-if (packageSelect && packageParam) {
-  const packageValues = {
-    Launch: 'Launch — ₹2,999',
-    Business: 'Business — ₹9,999 (Most Popular)',
-    Custom: "Custom — Let's Talk"
-  };
-  packageSelect.value = packageValues[packageParam] || '';
-}
-
-document.querySelectorAll('[data-package]').forEach((link) => {
-  link.addEventListener('click', () => {
-    const packageSelect = document.getElementById('package');
-    if (packageSelect) packageSelect.value = link.dataset.package;
-  });
-});
 
 if (form) {
   form.addEventListener('submit', function (e) {
@@ -33,7 +209,9 @@ if (form) {
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const phone = document.getElementById('phone').value.trim();
-    const pkg = document.getElementById('package').value;
+    const packageId = document.getElementById('package').value;
+    const selectedPackage = pricingConfig?.packages.find((item) => item.id === packageId);
+    const pkg = selectedPackage ? `${selectedPackage.name} — ${formatPrice(selectedPackage.offerPrice)}` : '';
     const requirement = document.getElementById('message').value.trim();
 
     if (!name || !email || !phone || !requirement) {
@@ -50,7 +228,7 @@ Phone: ${phone}
 Package: ${pkg || 'Not selected yet'}
 Requirement: ${requirement}`;
 
-    window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(createWhatsAppUrl(text), '_blank', 'noopener,noreferrer');
   });
 }
 
@@ -127,43 +305,6 @@ if (typewriterEl) {
     setTimeout(type, deleting ? 60 : 100);
   }
   type();
-}
-
-const breakdownCard = document.getElementById('breakdownCard');
-if (breakdownCard) {
-  const breakdowns = {
-    Launch: { name: 'Launch', price: '₹2,999', scope: '1 page', timeline: '3–5 days', payment: '50% advance', action: 'Choose Launch', package: 'Launch' },
-    Business: { name: 'Business', price: '₹9,999', scope: 'Up to 5 pages', timeline: '7–10 days', payment: '50% advance', action: 'Choose Business', package: 'Business' },
-    Custom: { name: 'Custom', price: 'From ₹19,999', scope: 'Custom scope', timeline: '3–6 weeks', payment: '50 / 30 / 20%', action: 'Let’s Talk', package: 'Custom' }
-  };
-
-  const updateBreakdown = (packageName) => {
-    const item = breakdowns[packageName];
-    if (!item) return;
-    document.getElementById('breakdownName').textContent = item.name;
-    document.getElementById('breakdownPrice').textContent = item.price;
-    document.getElementById('breakdownScope').textContent = item.scope;
-    document.getElementById('breakdownTimeline').textContent = item.timeline;
-    document.getElementById('breakdownPayment').textContent = item.payment;
-    document.getElementById('breakdownAction').textContent = item.action;
-    document.getElementById('breakdownAction').href = `index.html?package=${item.package}#contact`;
-    document.querySelectorAll('.package-switcher a').forEach((link) => {
-      link.classList.toggle('active', link.dataset.package === packageName);
-    });
-  };
-
-  const detailSections = Array.from(document.querySelectorAll('.package-details-list section'));
-  const updateFromScroll = () => {
-    const marker = window.scrollY + window.innerHeight * 0.35;
-    let active = detailSections[0];
-    detailSections.forEach((section) => {
-      if (section.offsetTop <= marker) active = section;
-    });
-    const packageName = active.id.replace('-details', '').replace(/^./, (letter) => letter.toUpperCase());
-    updateBreakdown(packageName);
-  };
-  window.addEventListener('scroll', updateFromScroll, { passive: true });
-  updateFromScroll();
 }
 
 const hamburger = document.getElementById('hamburger');
