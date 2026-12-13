@@ -1,0 +1,7 @@
+PROJECT_STRUCTURE.txt
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+.env

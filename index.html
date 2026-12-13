@@ -58,9 +58,10 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" />
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="base.css" />
-  <link rel="stylesheet" href="layout.css" />
-  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/template.css" />
 
 </head>
 
@@ -68,7 +69,7 @@
 <div class="mobile-nav" id="mobileNav">
   <a href="#how-it-works">How It Works</a>
   <a href="pricing.html">Pricing</a>
-  <a href="#templates">Templates</a>
+  <a href="template.html">Templates</a>
   <a href="#about">About</a>
   <a href="#contact">Contact</a>
   <a href="#contact" class="mobile-cta">Get a Website →</a>
@@ -80,7 +81,7 @@
   <div class="nav-links" id="navLinks">
     <a href="#how-it-works">How It Works</a>
     <a href="pricing.html">Pricing</a>
-    <a href="#templates">Templates</a>
+    <a href="template.html">Templates</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </div>
@@ -214,44 +215,12 @@
   <div class="section-tag">Templates</div>
   <h2 class="section-heading">Choose a starting style</h2>
   <p class="section-sub">Pick a template close to your business. We adapt the colours, copy, sections and branding to make it yours.</p>
-  <div class="demos-grid">
-    <div class="demo-card">
-      <div class="demo-thumb"><div class="scan-line"></div>🎓</div>
-      <div class="demo-info">
-        <div class="demo-tier">Launch — Education</div>
-        <h3>Roy Excellence Institute</h3>
-        <p>JEE, NEET &amp; Board coaching centre in South Kolkata. Single page with map, WhatsApp and enquiry form.</p>
-        <a href="https://neocodes061.github.io/demo-1" target="_blank" rel="noopener" class="demo-link">Preview Template →</a>
-      </div>
-    </div>
-    <div class="demo-card">
-      <div class="demo-thumb"><div class="scan-line"></div>🏥</div>
-      <div class="demo-info">
-        <div class="demo-tier">Launch — Healthcare</div>
-        <h3>BrightPath NEET Academy</h3>
-        <p>NEET coaching centre in Jaipur. Stats, about section, courses and contact form on a single fast-loading page.</p>
-        <a href="https://neocodes061.github.io/demo-2" target="_blank" rel="noopener" class="demo-link">Preview Template →</a>
-      </div>
-    </div>
-    <div class="demo-card">
-      <div class="demo-thumb"><div class="scan-line"></div>🏆</div>
-      <div class="demo-info">
-        <div class="demo-tier">Custom — Multi Page</div>
-        <h3>BrightPath NEET — Full Site</h3>
-        <p>4-page site with Home, About &amp; Gallery, Courses, and Contact. An example of a custom multi-page project with a WhatsApp CTA.</p>
-        <a href="https://neocodes061.github.io/demo-3" target="_blank" rel="noopener" class="demo-link">Preview Template →</a>
-      </div>
-    </div>
-    <div class="demo-card">
-      <div class="demo-thumb"><div class="scan-line"></div>🛍️</div>
-      <div class="demo-info">
-        <div class="demo-tier">Custom</div>
-        <h3>Luxora Accessories</h3>
-        <p>Multi-page product showcase for an accessories brand. Shows we build beyond coaching centres too.</p>
-        <a href="https://neocodes061.github.io/shopping-demo" target="_blank" rel="noopener" class="demo-link">Preview Template →</a>
-      </div>
-    </div>
+  <div class="template-carousel-shell">
+    <button class="template-carousel-button template-carousel-prev" type="button" aria-label="Previous templates">←</button>
+    <div class="template-carousel" id="templateCarousel" aria-label="Featured website templates"></div>
+    <button class="template-carousel-button template-carousel-next" type="button" aria-label="Next templates">→</button>
   </div>
+  <a href="template.html" class="btn-primary template-explore-cta">Explore All Templates →</a>
 </section>
 
 <section class="about-section" id="about">
@@ -352,7 +321,9 @@
 </footer>
 
 <script src="js/pricing-config.js" defer></script>
-<script src="main.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/template_data.js" defer></script>
+<script src="js/template.js" defer></script>
 <script src="js/site.js" defer></script>
 
 </body>

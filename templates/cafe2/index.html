@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROASTLINE | Espresso &amp; Bakery Bar</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER (3-CELL ARCHITECTURAL GRID BAR) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-grid">
+      <a href="#hero" class="brand-cell">
+        <span class="vermilion-dot"></span>
+        <strong>ROASTLINE</strong>
+        <small>CAFÉ BAR</small>
+      </a>
+
+      <div class="status-cell">
+        <span>SLOW BAR &bull; POUR-OVER &bull; ESPRESSO</span>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">MENU</button>
+
+      <nav class="nav-cell" id="siteNav">
+        <a href="#hero"><span>01</span> SPACE</a>
+        <a href="#menu"><span>02</span> MENU</a>
+        <a href="#reviews"><span>03</span> NOTES</a>
+        <a href="#contact"><span>04</span> VISIT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (BENTO MOSAIC STAGE + NUMBERED SWITCHER) -->
+    <section class="hero" id="hero">
+      <div class="bento-deck" id="bentoDeck">
+        <!-- Slide 1 -->
+        <article class="bento-slide active">
+          <div class="bento-main">
+            <div class="bento-artwork" role="img" aria-label="Minimalist geometric illustration of espresso extraction">
+              <svg viewBox="0 0 400 260" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="260" fill="#181818"/>
+                <circle cx="200" cy="130" r="88" fill="none" stroke="#d9381e" stroke-width="2"/>
+                <circle cx="200" cy="130" r="54" fill="#d9381e" opacity="0.9"/>
+                <line x1="40" y1="130" x2="360" y2="130" stroke="#eceae4" stroke-width="1" stroke-dasharray="4 4"/>
+                <text x="24" y="34" fill="#eceae4" font-family="monospace" font-size="11" letter-spacing="2">FIG 01 // EXTRACTION 9 BAR</text>
+              </svg>
+            </div>
+            <div class="bento-headline">
+              <span class="mono-tag">BATCH 01 &mdash; ESPRESSO &amp; FILTER BAR</span>
+              <h1>Precision-Roasted Single-Estate Coffee Without the Rush</h1>
+              <p>Small-lot beans roasted weekly in-house and brewed to order at our sunlit tasting counter.</p>
+              <a href="#menu" class="btn-sharp">Inspect Brew Menu &rarr;</a>
+            </div>
+          </div>
+
+          <div class="bento-side">
+            <div class="side-block bg-vermilion">
+              <span class="mono-label">ROAST PROFILE</span>
+              <strong>Light to Medium-Light</strong>
+              <p>Roasted every Tuesday &amp; Friday morning for bright florals and clean sweetness.</p>
+            </div>
+            <div class="side-block bg-paper">
+              <span class="mono-label">BREW METHODS</span>
+              <strong>Pour-Over &bull; Immersion &bull; Espresso</strong>
+              <p>Dialed in hourly by water mineral balance and ambient temperature.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="bento-slide">
+          <div class="bento-main">
+            <div class="bento-artwork" role="img" aria-label="Minimalist geometric illustration of sourdough and pastry">
+              <svg viewBox="0 0 400 260" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="260" fill="#231f1d"/>
+                <rect x="95" y="55" width="210" height="150" fill="none" stroke="#eceae4" stroke-width="1.5"/>
+                <circle cx="200" cy="130" r="46" fill="#e2a856"/>
+                <line x1="95" y1="55" x2="305" y2="205" stroke="#d9381e" stroke-width="1.5"/>
+                <text x="24" y="34" fill="#eceae4" font-family="monospace" font-size="11" letter-spacing="2">FIG 02 // MORNING VIENNOISERIE</text>
+              </svg>
+            </div>
+            <div class="bento-headline">
+              <span class="mono-tag">BATCH 02 &mdash; COUNTER BAKERY</span>
+              <h1>Cultured Butter Pastries &amp; Seeded Sourdough</h1>
+              <p>Baked in limited morning trays to pair cleanly with washed filter coffees and velvety cortados.</p>
+              <a href="#menu" class="btn-sharp">See Bakery List &rarr;</a>
+            </div>
+          </div>
+
+          <div class="bento-side">
+            <div class="side-block bg-carbon">
+              <span class="mono-label">OVEN DROP</span>
+              <strong>8:00 AM &amp; 11:30 AM</strong>
+              <p>Warm caramelized pastries, whipped herb butter toast, and dark chocolate rye cookies.</p>
+            </div>
+            <div class="side-block bg-paper">
+              <span class="mono-label">SEATING</span>
+              <strong>18-Seat Acoustic Counter</strong>
+              <p>Designed for quiet reading, sketching, and unhurried tasting flights.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="bento-slide">
+          <div class="bento-main">
+            <div class="bento-artwork" role="img" aria-label="Minimalist geometric illustration of slow cold drip tower">
+              <svg viewBox="0 0 400 260" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="260" fill="#14181f"/>
+                <polygon points="200,36 275,215 125,215" fill="none" stroke="#eceae4" stroke-width="1.5"/>
+                <circle cx="200" cy="155" r="32" fill="#d9381e"/>
+                <text x="24" y="34" fill="#eceae4" font-family="monospace" font-size="11" letter-spacing="2">FIG 03 // 14-HOUR COLD DRIP</text>
+              </svg>
+            </div>
+            <div class="bento-headline">
+              <span class="mono-tag">BATCH 03 &mdash; COLD EXTRACTION</span>
+              <h1>Slow-Dripped Glass-Tower Coffee &amp; Citrus Tonic</h1>
+              <p>One drop per second through glass spirals for a syrupy, low-acid finish served over hand-cut crystal ice.</p>
+              <a href="#contact" class="btn-sharp">Find The Bar &rarr;</a>
+            </div>
+          </div>
+
+          <div class="bento-side">
+            <div class="side-block bg-vermilion">
+              <span class="mono-label">BOTTLED TO GO</span>
+              <strong>250ml Amber Glass Flasks</strong>
+              <p>Take home concentrated slow-drip coffee or botanical cascara tonic.</p>
+            </div>
+            <div class="side-block bg-paper">
+              <span class="mono-label">BEANS FOR HOME</span>
+              <strong>Whole Bean &amp; Custom Grind</strong>
+              <p>250g valve bags ground on demand for filter, plunger, or espresso brewers.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Slider Control Bar -->
+      <div class="slider-strip">
+        <div class="strip-tabs" id="stripTabs">
+          <button type="button" class="strip-tab active" data-slide="0">[01] ESPRESSO &amp; POUR-OVER</button>
+          <button type="button" class="strip-tab" data-slide="1">[02] COUNTER BAKERY</button>
+          <button type="button" class="strip-tab" data-slide="2">[03] SLOW COLD DRIP</button>
+        </div>
+        <div class="strip-arrows">
+          <button type="button" id="prevSlide" aria-label="Previous Slide">&larr;</button>
+          <button type="button" id="nextSlide" aria-label="Next Slide">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU SECTION (ARCHITECTURAL SPEC SHEET TABLE) -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <span class="mono-tag">INDEX 02 // DAILY OFFERING</span>
+            <h2>Brew Bar &amp; Counter Sheet</h2>
+          </div>
+
+          <div class="filter-group" id="menuFilters">
+            <button type="button" class="filter-chip active" data-cat="all">ALL (06)</button>
+            <button type="button" class="filter-chip" data-cat="filter">POUR-OVER &amp; COLD</button>
+            <button type="button" class="filter-chip" data-cat="espresso">ESPRESSO BAR</button>
+            <button type="button" class="filter-chip" data-cat="pastry">PASTRY</button>
+          </div>
+        </div>
+
+        <div class="spec-table" id="specTable">
+          <div class="spec-row" data-cat="filter">
+            <div class="spec-code">01 / FILTER</div>
+            <div class="spec-title">
+              <h3>Single-Estate Washed Pour-Over</h3>
+              <p>Brewed to order at 93&deg;C &bull; 1:16 ratio</p>
+            </div>
+            <div class="spec-notes">Jasmine, White Peach, Bergamot</div>
+            <div class="spec-price">&#8377;290</div>
+          </div>
+
+          <div class="spec-row" data-cat="filter">
+            <div class="spec-code">02 / DRIP</div>
+            <div class="spec-title">
+              <h3>14-Hour Glass-Tower Cold Drip</h3>
+              <p>Served neat over a single clear ice sphere</p>
+            </div>
+            <div class="spec-notes">Cacao Nib, Fig, Molasses</div>
+            <div class="spec-price">&#8377;260</div>
+          </div>
+
+          <div class="spec-row" data-cat="espresso">
+            <div class="spec-code">03 / MILK</div>
+            <div class="spec-title">
+              <h3>Double Ristretto Cortado</h3>
+              <p>40ml sweet double shot with micro-textured whole or oat milk</p>
+            </div>
+            <div class="spec-notes">Roasted Hazelnut, Toffee</div>
+            <div class="spec-price">&#8377;210</div>
+          </div>
+
+          <div class="spec-row" data-cat="espresso">
+            <div class="spec-code">04 / TONIC</div>
+            <div class="spec-title">
+              <h3>Blood Orange &amp; Espresso Botanical Tonic</h3>
+              <p>Pulled over quinine tonic water and fresh citrus peel</p>
+            </div>
+            <div class="spec-notes">Sparkling Citrus, Crisp Bitterness</div>
+            <div class="spec-price">&#8377;250</div>
+          </div>
+
+          <div class="spec-row" data-cat="pastry">
+            <div class="spec-code">05 / BAKE</div>
+            <div class="spec-title">
+              <h3>Toasted Sesame &amp; Honey Kouign-Amann</h3>
+              <p>Caramelized laminated pastry crust with roasted seed paste</p>
+            </div>
+            <div class="spec-notes">Nutty, Flaky, Salted Caramel</div>
+            <div class="spec-price">&#8377;230</div>
+          </div>
+
+          <div class="spec-row" data-cat="pastry">
+            <div class="spec-code">06 / TOAST</div>
+            <div class="spec-title">
+              <h3>Whipped Herb Butter &amp; Country Sourdough</h3>
+              <p>Thick-cut 36-hour fermented loaf charred on cast iron</p>
+            </div>
+            <div class="spec-notes">Savory, Tangy Crumb, Sea Salt</div>
+            <div class="spec-price">&#8377;240</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION (NUMBERED BROADSHEET INDEX) -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-tag">INDEX 03 // FIELD NOTES</span>
+          <h2>What Regulars &amp; Coffee Drinkers Say</h2>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <span class="big-num">01</span>
+            <p>&ldquo;The cleanest pour-over in town. You can actually taste the floral notes without any muddy bitterness.&rdquo;</p>
+            <div class="note-author">
+              <strong>RITWIK CHATTERJEE</strong>
+              <span>Home Brewer &bull; Regular</span>
+            </div>
+          </article>
+
+          <article class="note-card">
+            <span class="big-num">02</span>
+            <p>&ldquo;Minimal stone counter, zero visual clutter, and a caramelized morning pastry that sells out before noon for good reason.&rdquo;</p>
+            <div class="note-author">
+              <strong>ANANYA SEN</strong>
+              <span>Industrial Designer</span>
+            </div>
+          </article>
+
+          <article class="note-card">
+            <span class="big-num">03</span>
+            <p>&ldquo;Staff actually know their roast dates and water chemistry. My weekly stop for whole beans and an afternoon cortado.&rdquo;</p>
+            <div class="note-author">
+              <strong>DEVRAJ BOSE</strong>
+              <span>Architect</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="broadsheet-contact">
+          <div class="contact-left">
+            <span class="mono-tag">INDEX 04 // LOCATION &amp; HOURS</span>
+            <h2>Visit The Roastery Bar</h2>
+            <p class="big-address">31 Dover Lane, Ground Floor<br />Ballygunge, Kolkata 700029</p>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-block">
+              <span class="mono-label">OPENING HOURS</span>
+              <p>Tuesday – Sunday: 8:00 AM – 9:30 PM<br />Monday: Closed (Roast Day)</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="mono-label">DIRECT TELEPHONE</span>
+              <p><a href="tel:+919830211445">+91 98302 11445</a></p>
+            </div>
+
+            <div class="contact-block">
+              <span class="mono-label">ELECTRONIC MAIL</span>
+              <p><a href="mailto:bar@roastlinecafe.example">bar@roastlinecafe.example</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-logo">ROASTLINE CAFÉ BAR</strong>
+        <p>Micro-Lot Coffee Roastery &amp; Slow Bar &bull; Kolkata</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">01 Space</a>
+        <a href="#menu">02 Menu</a>
+        <a href="#reviews">03 Notes</a>
+        <a href="#contact">04 Visit</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Roastline Café Bar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:bar@roastlinecafe.example" class="fab-item fab-mail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Open Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

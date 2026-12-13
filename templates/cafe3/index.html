@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hearth &amp; Crumb | Neighborhood Bakery &amp; Coffee House</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER (SPLIT-CENTERED EMBLEM NAVIGATION) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-split">
+      <nav class="nav-group nav-left">
+        <a href="#hero">Our Space</a>
+        <a href="#menu">Menu</a>
+      </nav>
+
+      <a href="#hero" class="brand-emblem">
+        <span class="emblem-leaf">&#10047;</span>
+        <strong>Hearth &amp; Crumb</strong>
+        <small>COFFEE &amp; MORNING BAKES</small>
+      </a>
+
+      <nav class="nav-group nav-right">
+        <a href="#reviews">Guest Love</a>
+        <a href="#contact">Visit Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer">
+      <a href="#hero">Our Space</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Guest Love</a>
+      <a href="#contact">Visit Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (CURVED PANORAMA + OVERLAPPING STORY CARD) -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-stage" id="heroStage">
+          <!-- Slide 1 -->
+          <article class="hero-slide active">
+            <div class="panorama-art" role="img" aria-label="Warm minimalist illustration of steaming coffee cup and morning sun">
+              <svg viewBox="0 0 900 380" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="warmDawn" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#e7c9a9"/>
+                    <stop offset="55%" stop-color="#d49b6a"/>
+                    <stop offset="100%" stop-color="#8c583a"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="380" fill="url(#warmDawn)"/>
+                <circle cx="670" cy="145" r="95" fill="#fff6ea" opacity="0.55"/>
+                <path d="M560 215 Q670 310 780 215 Z" fill="#3b2a20"/>
+                <path d="M625 165 Q615 140 628 118 M670 155 Q660 130 673 108 M715 165 Q705 140 718 118" fill="none" stroke="#fffdf9" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+              </svg>
+            </div>
+
+            <div class="story-card">
+              <span class="soft-pill">Freshly Brewed Every Morning</span>
+              <h1>Slow Coffee, Warm Sourdough &amp; Sunlit Corners</h1>
+              <p>Settle into soft linen seating with small-batch roasted espresso, velvety oat lattes, and pastries baked right behind the counter.</p>
+              <a href="#menu" class="btn-warm">Browse Today&rsquo;s Menu</a>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero-slide">
+            <div class="panorama-art" role="img" aria-label="Warm minimalist illustration of golden croissants and rolling hills">
+              <svg viewBox="0 0 900 380" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="ovenGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#dfba8c"/>
+                    <stop offset="60%" stop-color="#c86d44"/>
+                    <stop offset="100%" stop-color="#5e3624"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="380" fill="url(#ovenGlow)"/>
+                <ellipse cx="660" cy="210" rx="135" ry="68" fill="#f5deb8" opacity="0.85"/>
+                <ellipse cx="660" cy="200" rx="95" ry="44" fill="#c86d44" opacity="0.7"/>
+                <circle cx="745" cy="110" r="42" fill="#fffdf9" opacity="0.4"/>
+              </svg>
+            </div>
+
+            <div class="story-card">
+              <span class="soft-pill">Straight From The Deck Oven</span>
+              <h1>Flaky Butter Croissants &amp; Honey Brioche Rolls</h1>
+              <p>Hand-shaped dough fermented overnight for a crisp golden crust, tender layers, and subtle caramelized sweetness.</p>
+              <a href="#menu" class="btn-warm">See Morning Bakes</a>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hero-slide">
+            <div class="panorama-art" role="img" aria-label="Warm minimalist illustration of botanical garden leaves and sunlit patio">
+              <svg viewBox="0 0 900 380" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gardenBreeze" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#cdd9c5"/>
+                    <stop offset="55%" stop-color="#7c9678"/>
+                    <stop offset="100%" stop-color="#3c523b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="380" fill="url(#gardenBreeze)"/>
+                <circle cx="680" cy="180" r="110" fill="#f7f2ea" opacity="0.35"/>
+                <path d="M680 270 C620 210 620 130 680 85 C740 130 740 210 680 270 Z" fill="#fffdf9" opacity="0.65"/>
+              </svg>
+            </div>
+
+            <div class="story-card">
+              <span class="soft-pill">Shaded Courtyard Patio</span>
+              <h1>Unhurried Afternoons Under Potted Olive &amp; Fern</h1>
+              <p>Bring a book, meet a friend over iced spiced chai, or linger over savory brunch tartines until dusk.</p>
+              <a href="#contact" class="btn-warm">Hours &amp; Location</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero-switcher" id="heroSwitcher">
+          <button type="button" class="switch-pill active" data-slide="0">01 &bull; Morning Pour</button>
+          <button type="button" class="switch-pill" data-slide="1">02 &bull; Warm Oven</button>
+          <button type="button" class="switch-pill" data-slide="2">03 &bull; Garden Patio</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU SECTION (FEATURED PAIRING SPOTLIGHT + SOFT FILTERABLE LIST) -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Crafted Daily</span>
+          <h2>Coffee, Bakes &amp; Light Brunch</h2>
+        </div>
+
+        <div class="menu-board">
+          <!-- Left Spotlight Card -->
+          <aside class="pairing-spotlight">
+            <span class="spotlight-tag">HOUSE PAIRING</span>
+            <h3>Velvet Oat Flat White &amp; Warm Almond Croissant</h3>
+            <p>Our signature medium-roast double espresso folded into creamy steamed oat milk, served alongside a twice-baked toasted almond pastry.</p>
+            <div class="spotlight-price">Combo &bull; &#8377;390</div>
+            <div class="spotlight-note">Available all morning until 12:30 PM</div>
+          </aside>
+
+          <!-- Right Filterable Menu -->
+          <div class="menu-panel">
+            <div class="menu-tabs" id="menuTabs">
+              <button type="button" class="tab-pill active" data-cat="all">All</button>
+              <button type="button" class="tab-pill" data-cat="coffee">Coffee &amp; Tea</button>
+              <button type="button" class="tab-pill" data-cat="bakery">Bakery</button>
+              <button type="button" class="tab-pill" data-cat="brunch">Brunch Plates</button>
+            </div>
+
+            <div class="menu-items" id="menuItems">
+              <div class="menu-row" data-cat="coffee">
+                <div>
+                  <h4>Honey &amp; Cinnamon Cortado</h4>
+                  <p>Rich double ristretto with silky warm milk, wildflower honey, and a dusting of spice.</p>
+                </div>
+                <span>&#8377;210</span>
+              </div>
+
+              <div class="menu-row" data-cat="coffee">
+                <div>
+                  <h4>Slow-Steeped Vanilla Cold Brew</h4>
+                  <p>16-hour steeped single-origin coffee infused with real vanilla bean pod.</p>
+                </div>
+                <span>&#8377;240</span>
+              </div>
+
+              <div class="menu-row" data-cat="bakery">
+                <div>
+                  <h4>Brown Butter Cardamom Knot</h4>
+                  <p>Soft braided brioche bun brushed with golden brown butter and pearl sugar.</p>
+                </div>
+                <span>&#8377;185</span>
+              </div>
+
+              <div class="menu-row" data-cat="bakery">
+                <div>
+                  <h4>Dark Chocolate &amp; Sea Salt Cookie</h4>
+                  <p>Crisp caramelized edges with a soft 70% dark chocolate center.</p>
+                </div>
+                <span>&#8377;160</span>
+              </div>
+
+              <div class="menu-row" data-cat="brunch">
+                <div>
+                  <h4>Whipped Feta &amp; Roasted Tomato Sourdough</h4>
+                  <p>Thick country toast, herbed whipped feta, blistered cherry tomatoes, and basil oil.</p>
+                </div>
+                <span>&#8377;330</span>
+              </div>
+
+              <div class="menu-row" data-cat="brunch">
+                <div>
+                  <h4>Creamy Mushroom &amp; Thyme Brioche</h4>
+                  <p>Pan-roasted forest mushrooms, garlic cream, and aged cheese on toasted brioche.</p>
+                </div>
+                <span>&#8377;350</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION (STAGGERED SOFT QUOTE BUBBLES) -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Kind Words</span>
+          <h2>Notes From Our Guests</h2>
+        </div>
+
+        <div class="bubbles-grid">
+          <article class="quote-bubble">
+            <p>&ldquo;Feels like stepping into a warm living room. The honey cinnamon cortado and cardamom knot are my favourite morning comfort.&rdquo;</p>
+            <div class="guest-meta">
+              <strong>Nandini Roy</strong>
+              <span>Morning Regular</span>
+            </div>
+          </article>
+
+          <article class="quote-bubble bubble-offset">
+            <p>&ldquo;Soft acoustic music, sunlit corners, and pastries that actually taste freshly baked rather than overly sweet.&rdquo;</p>
+            <div class="guest-meta">
+              <strong>Arjun Dasgupta</strong>
+              <span>Book Lover &amp; Guest</span>
+            </div>
+          </article>
+
+          <article class="quote-bubble">
+            <p>&ldquo;The whipped feta sourdough and cold brew make weekend brunch effortless. Warm, unhurried hospitality every single visit.&rdquo;</p>
+            <div class="guest-meta">
+              <strong>Meera Sen</strong>
+              <span>Local Visitor</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="hospitality-card">
+          <div class="hosp-head">
+            <span class="eyebrow">Come Say Hello</span>
+            <h2>Address &amp; Direct Contact</h2>
+          </div>
+
+          <div class="hosp-columns">
+            <div class="hosp-col">
+              <h3>Café Address</h3>
+              <p>22 Hindustan Road, Ground Floor<br />Gariahat, Kolkata 700029</p>
+            </div>
+
+            <div class="hosp-col">
+              <h3>Opening Hours</h3>
+              <p>Tuesday – Sunday: 8:00 AM – 9:30 PM<br />Monday: Closed</p>
+            </div>
+
+            <div class="hosp-col">
+              <h3>Phone &amp; Email</h3>
+              <p>
+                Phone: <a href="tel:+919830755443">+91 98307 55443</a><br />
+                Email: <a href="mailto:hello@hearthandcrumb.example">hello@hearthandcrumb.example</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo">&#10047; Hearth &amp; Crumb</a>
+        <p>Small-batch coffee, morning bakes, and sunlit hospitality.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#hero">Our Space</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Guest Love</a>
+        <a href="#contact">Visit Us</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Hearth &amp; Crumb Café. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:hello@hearthandcrumb.example" class="fab-item fab-mail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Visit Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

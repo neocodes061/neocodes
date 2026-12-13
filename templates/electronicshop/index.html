@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CircuitHaus | Electronics, Audio &amp; Smart Devices</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#hero" class="brand">CIRCUIT<span>HAUS</span></a>
+        <span class="status-pill">Authorized Retail</span>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Showroom</a>
+        <a href="#catalog">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Store Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (SPLIT SHOWCASE + TOP PROGRESS TRACKS) -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-tracks" id="heroTracks">
+          <button type="button" class="track-btn active" data-index="0"><span></span></button>
+          <button type="button" class="track-btn" data-index="1"><span></span></button>
+          <button type="button" class="track-btn" data-index="2"><span></span></button>
+        </div>
+
+        <div class="hero-deck" id="heroDeck">
+          <article class="deck-slide active">
+            <div class="deck-text">
+              <span class="spec-badge">01 / 03 &bull; FLAGSHIP AUDIO &amp; DESK GEAR</span>
+              <h1>Test Real Hardware Before You Buy</h1>
+              <p>Audition studio headphones, mechanical keyboards, GaN fast chargers, and 4K monitors at live demo stations with full brand warranty.</p>
+              <div class="deck-actions">
+                <a href="#catalog" class="btn-cobalt">Browse Catalog</a>
+                <a href="#contact" class="btn-ghost">Visit Showroom</a>
+              </div>
+            </div>
+            <div class="deck-media">
+              <img src="https://unsplash.com" alt="Wireless headphones and precision electronics on a clean showroom desk" />
+            </div>
+          </article>
+
+          <article class="deck-slide">
+            <div class="deck-text">
+              <span class="spec-badge">02 / 03 &bull; SMART HOME &amp; POWER</span>
+              <h1>Reliable Power &amp; Connected Home Essentials</h1>
+              <p>Pure-sine-wave inverters, 140W USB-C multi-port adapters, smart plugs, and indoor security cameras backed by local service support.</p>
+              <div class="deck-actions">
+                <a href="#catalog" class="btn-cobalt">See Power &amp; Smart</a>
+                <a href="#reviews" class="btn-ghost">Buyer Reviews</a>
+              </div>
+            </div>
+            <div class="deck-media">
+              <img src="https://unsplash.com" alt="Modern smart home devices and charging accessories arranged neatly" />
+            </div>
+          </article>
+
+          <article class="deck-slide">
+            <div class="deck-text">
+              <span class="spec-badge">03 / 03 &bull; TAX INVOICE &amp; TRADE-IN</span>
+              <h1>Genuine GST Billing &amp; Transparent Pricing</h1>
+              <p>Every unit ships sealed with official manufacturer warranty, instant UPI or card checkout, and honest advice from hardware specialists.</p>
+              <div class="deck-actions">
+                <a href="#contact" class="btn-cobalt">Store Address &amp; Hours</a>
+                <a href="#catalog" class="btn-ghost">All Products</a>
+              </div>
+            </div>
+            <div class="deck-media">
+              <img src="https://unsplash.com" alt="Electronics retail counter with packaged gadgets and accessories" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRODUCTS & ACCESSORIES CATALOG (2-COL SPEC GRID) -->
+    <section class="catalog-section section-pad" id="catalog">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">In-Stock Showroom Picks</span>
+            <h2>Electronics, Audio &amp; Accessories</h2>
+          </div>
+
+          <div class="filter-pills" id="catalogFilters">
+            <button type="button" class="pill-btn active" data-cat="all">All Items</button>
+            <button type="button" class="pill-btn" data-cat="audio">Audio</button>
+            <button type="button" class="pill-btn" data-cat="power">Power &amp; Cables</button>
+            <button type="button" class="pill-btn" data-cat="smart">Smart &amp; Desk</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid">
+          <article class="product-card" data-cat="audio">
+            <div class="product-meta">
+              <span class="cat-label">AUDIO</span>
+              <span class="warranty-tag">1 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>Pulse ANC Wireless Over-Ear</h3>
+              <strong class="product-price">&#8377;7,499</strong>
+            </div>
+            <p>Hybrid active noise cancellation, 45-hour battery life, multipoint Bluetooth 5.3, and plush memory-foam earcups.</p>
+          </article>
+
+          <article class="product-card" data-cat="audio">
+            <div class="product-meta">
+              <span class="cat-label">AUDIO</span>
+              <span class="warranty-tag">1 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>Studio USB-C Condenser Mic</h3>
+              <strong class="product-price">&#8377;5,299</strong>
+            </div>
+            <p>Cardioid pickup capsule, zero-latency headphone monitoring jack, and heavy metal desk stand for calls &amp; streaming.</p>
+          </article>
+
+          <article class="product-card" data-cat="power">
+            <div class="product-meta">
+              <span class="cat-label">POWER</span>
+              <span class="warranty-tag">2 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>VoltGaN 100W 3-Port Fast Charger</h3>
+              <strong class="product-price">&#8377;3,199</strong>
+            </div>
+            <p>Dual USB-C PD + USB-A output powers a laptop, tablet, and phone simultaneously in a compact foldable body.</p>
+          </article>
+
+          <article class="product-card" data-cat="power">
+            <div class="product-meta">
+              <span class="cat-label">POWER</span>
+              <span class="warranty-tag">1 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>20,000mAh 65W PD Power Bank</h3>
+              <strong class="product-price">&#8377;2,699</strong>
+            </div>
+            <p>High-density lithium cell with digital percentage readout and pass-through charging for travel days.</p>
+          </article>
+
+          <article class="product-card" data-cat="smart">
+            <div class="product-meta">
+              <span class="cat-label">SMART &amp; DESK</span>
+              <span class="warranty-tag">1 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>KeyCraft 75% Wireless Mechanical</h3>
+              <strong class="product-price">&#8377;4,899</strong>
+            </div>
+            <p>Hot-swappable tactile switches, white LED backlight, Mac/Windows toggle, and tri-mode wireless connection.</p>
+          </article>
+
+          <article class="product-card" data-cat="smart">
+            <div class="product-meta">
+              <span class="cat-label">SMART &amp; DESK</span>
+              <span class="warranty-tag">1 Yr Warranty</span>
+            </div>
+            <div class="product-title-row">
+              <h3>2K Pan-Tilt Smart Home Cam</h3>
+              <strong class="product-price">&#8377;2,399</strong>
+            </div>
+            <p>Crisp 2K night vision, two-way talk, motion alerts, and local microSD + cloud recording options.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION (3-COLUMN VERIFIED BUYER STRIP) -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">Customer Feedback</span>
+          <h2>Trusted by Everyday Buyers</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="item-tag">VoltGaN 100W Charger</span>
+            </div>
+            <p>&ldquo;Picked up the 100W GaN charger for my work laptop and phone. Stays cool even under heavy load and saved space in my backpack.&rdquo;</p>
+            <div class="buyer-info">
+              <strong>Debashis Mukherjee</strong>
+              <span>Software Architect</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="item-tag">Pulse ANC Headphones</span>
+            </div>
+            <p>&ldquo;Being able to test the ANC and clamping comfort right at the counter made choosing easy. Great value and proper GST bill.&rdquo;</p>
+            <div class="buyer-info">
+              <strong>Nandini Sen</strong>
+              <span>Video Editor</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="item-tag">KeyCraft 75% Mechanical</span>
+            </div>
+            <p>&ldquo;Typing feels crisp and solid, and the staff helped me pick switches that wouldn&rsquo;t bother coworkers. Will definitely return.&rdquo;</p>
+            <div class="buyer-info">
+              <strong>Rohan Verma</strong>
+              <span>Product Analyst</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">Showroom Details</span>
+          <h2>Address &amp; Contact Info</h2>
+        </div>
+
+        <div class="contact-cards">
+          <div class="info-card">
+            <h3>Showroom Address</h3>
+            <p>48 Sarat Bose Road, Ground Floor<br />Near Lansdowne, Kolkata 700020</p>
+          </div>
+
+          <div class="info-card">
+            <h3>Store Hours</h3>
+            <p>Monday – Saturday: 10:30 AM – 9:00 PM<br />Sunday: 11:00 AM – 7:00 PM</p>
+          </div>
+
+          <div class="info-card">
+            <h3>Phone &amp; Email</h3>
+            <p>
+              Phone: <a href="tel:+919830944556">+91 98309 44556</a><br />
+              Email: <a href="mailto:care@circuithaus.example">care@circuithaus.example</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">CIRCUIT<span>HAUS</span></a>
+        <p>Consumer Electronics, Audio Gear, Power Accessories &amp; Smart Devices.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#hero">Showroom</a>
+        <a href="#catalog">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Store Info</a>
+      </nav>
+    </div>
+
+    <div class="footer-base">
+      <div class="container">
+        <p>&copy; 2026 CircuitHaus Electronics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-box" id="fabBox">
+    <div class="fab-list" id="fabList" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:care@circuithaus.example" class="fab-item fab-mail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Open Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

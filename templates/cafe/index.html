@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roast & Crumb | Artisan Café</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">Roast <span>&amp;</span> Crumb</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Visit Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Slider Gallery -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" id="heroSlides">
+        <div class="slide active" style="background-image: url('https://unsplash.com');">
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="eyebrow">Small-Batch Roastery</span>
+              <h1>Freshly Roasted, Slowly Brewed</h1>
+              <p>Handcrafted espresso and warm sourdough bakes served daily from 8 AM.</p>
+              <a href="#menu" class="btn-primary">Explore Menu</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('https://unsplash.com');">
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="eyebrow">Cozy Corners</span>
+              <h1>Your Neighbourhood Work &amp; Chill Spot</h1>
+              <p>Sunlight, fast Wi-Fi, and single-origin pour-overs made to order.</p>
+              <a href="#contact" class="btn-primary">Find Us</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('https://unsplash.com');">
+          <div class="slide-overlay">
+            <div class="container slide-content">
+              <span class="eyebrow">Morning Bakes</span>
+              <h1>Artisan Pastries &amp; All-Day Brunch</h1>
+              <p>Flaky butter croissants, avocado tartines, and house-made cold brews.</p>
+              <a href="#menu" class="btn-primary">See Specials</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="slider-btn prev" id="prevSlide" aria-label="Previous Slide">&#10094;</button>
+      <button class="slider-btn next" id="nextSlide" aria-label="Next Slide">&#10095;</button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Curated Flavours</span>
+          <h2>Our Café Menu</h2>
+        </div>
+
+        <div class="menu-tabs" id="menuTabs">
+          <button class="tab-btn active" data-category="all">All</button>
+          <button class="tab-btn" data-category="coffee">Coffee &amp; Brews</button>
+          <button class="tab-btn" data-category="bakery">Bakery</button>
+          <button class="tab-btn" data-category="brunch">All-Day Brunch</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-card-top">
+              <h3>Classic Flat White</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p>Double ristretto shot topped with velvety micro-foamed whole or oat milk.</p>
+          </article>
+
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-card-top">
+              <h3>18-Hour Vanilla Cold Brew</h3>
+              <span class="price">₹260</span>
+            </div>
+            <p>Steeped single-origin Arabica infused with real Madagascar vanilla bean.</p>
+          </article>
+
+          <article class="menu-card" data-category="bakery">
+            <div class="menu-card-top">
+              <h3>Almond Frangipane Croissant</h3>
+              <span class="price">₹240</span>
+            </div>
+            <p>Twice-baked French butter croissant filled with roasted almond cream.</p>
+          </article>
+
+          <article class="menu-card" data-category="bakery">
+            <div class="menu-card-top">
+              <h3>Dark Chocolate Sea Salt Cookie</h3>
+              <span class="price">₹160</span>
+            </div>
+            <p>Crisp edges, gooey 70% dark couverture centre, finished with flaky salt.</p>
+          </article>
+
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <h3>Smashed Avocado Sourdough</h3>
+              <span class="price">₹340</span>
+            </div>
+            <p>Country sourdough, whipped feta, cherry tomatoes, chili oil &amp; dukkah.</p>
+          </article>
+
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <h3>Truffle Mushroom Toast</h3>
+              <span class="price">₹360</span>
+            </div>
+            <p>Sautéed wild mushrooms, herbed ricotta, and aged parmesan on brioche.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Guest Stories</span>
+          <h2>Loved by Regulars</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Hands down the smoothest cold brew in town. Warm lighting, quiet playlists, and staff who remember your order."</p>
+            <div class="reviewer">
+              <strong>Ananya Sharma</strong>
+              <span>Local Guide</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Their almond croissant right out of the oven with a flat white is my non-negotiable Sunday ritual."</p>
+            <div class="reviewer">
+              <strong>Rohan Verma</strong>
+              <span>Verified Guest</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Great spot to get work done for a couple of hours. Generous brunch portions and genuinely great espresso."</p>
+            <div class="reviewer">
+              <strong>Meera Nair</strong>
+              <span>Regular Visitor</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Last Section: Address & Contact Info Only (No Forms, No Social Links) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Drop By</span>
+          <h2>Address &amp; Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3>Location</h3>
+            <p>24 Park Street, Ground Floor<br />Near Allen Park, Kolkata 700016</p>
+          </div>
+
+          <div class="contact-box">
+            <h3>Opening Hours</h3>
+            <p>Monday – Friday: 8:00 AM – 10:00 PM<br />Saturday – Sunday: 8:30 AM – 11:00 PM</p>
+          </div>
+
+          <div class="contact-box">
+            <h3>Direct Contact</h3>
+            <p>
+              Phone: <a href="tel:+919876543210">+91 98765 43210</a><br />
+              Email: <a href="mailto:hello@roastandcrumb.example">hello@roastandcrumb.example</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clear Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">Roast <span>&amp;</span> Crumb</a>
+        <p>Small-batch coffee &amp; artisan bakes crafted fresh every morning.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Visit Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Roast &amp; Crumb Café. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Button (Unfolds into WhatsApp, Mail, Instagram) -->
+  <div class="fab-container" id="fabContainer">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-whatsapp" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:hello@roastandcrumb.example" class="fab-item fab-mail" aria-label="Send an Email">
+        <span class="fab-label">Email</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-instagram" aria-label="Visit Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Open Contact Options">
+      <svg class="icon-chat" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

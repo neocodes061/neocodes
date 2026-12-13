@@ -1,0 +1,684 @@
+/* ==========================================================================
+   1. BASE & HARDWARE SHOWROOM TOKENS
+   ========================================================================== */
+:root {
+  --bg-slate: #eef2f6;
+  --bg-surface: #ffffff;
+  --bg-muted: #e2e8f0;
+  --ink-navy: #0f172a;
+  --ink-secondary: #475569;
+  --cobalt: #1d4ed8;
+  --cobalt-dark: #1e40af;
+  --amber: #d97706;
+  --line: #cbd5e1;
+  --radius: 8px;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-slate);
+  color: var(--ink-navy);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1140px, 92%);
+  margin: 0 auto;
+}
+
+.section-pad {
+  padding: 5.25rem 0;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  margin-bottom: 0.4rem;
+}
+
+.section-center {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-center h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.btn-cobalt,
+.btn-ghost {
+  display: inline-block;
+  padding: 0.85rem 1.6rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-cobalt {
+  background: var(--cobalt);
+  color: #fff;
+  border: 1px solid var(--cobalt);
+}
+
+.btn-cobalt:hover {
+  background: var(--cobalt-dark);
+}
+
+.btn-ghost {
+  background: var(--bg-surface);
+  color: var(--ink-navy);
+  border: 1px solid var(--line);
+}
+
+.btn-ghost:hover {
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+
+/* ==========================================================================
+   2. HEADER & NAVIGATION
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: var(--ink-navy);
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--cobalt);
+}
+
+.status-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--amber);
+  background: #fef3c7;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+}
+
+.site-nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--cobalt);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 24px;
+  height: 2px;
+  background: var(--ink-navy);
+}
+
+@media (max-width: 780px) {
+  .status-pill {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    padding: 1.25rem 4%;
+    gap: 1rem;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+}
+
+/* ==========================================================================
+   3. HERO SLIDER GALLERY (SPLIT SHOWCASE + TOP PROGRESS TRACKS)
+   ========================================================================== */
+.hero {
+  padding: 2.5rem 0 4rem;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-tracks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+}
+
+.track-btn {
+  background: var(--bg-muted);
+  border: none;
+  height: 5px;
+  border-radius: 999px;
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+}
+
+.track-btn span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--cobalt);
+  transition: width 0.35s ease;
+}
+
+.track-btn.active span {
+  width: 100%;
+}
+
+.deck-slide {
+  display: none;
+}
+
+.deck-slide.active {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.spec-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--amber);
+  margin-bottom: 0.85rem;
+}
+
+.deck-text h1 {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 900;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.deck-text p {
+  color: var(--ink-secondary);
+  font-size: 1.03rem;
+  margin-bottom: 1.85rem;
+  max-width: 510px;
+}
+
+.deck-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.deck-media img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .deck-slide.active {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .deck-media img {
+    height: 240px;
+  }
+}
+
+/* ==========================================================================
+   4. PRODUCTS & ACCESSORIES CATALOG (2-COL SPEC GRID)
+   ========================================================================== */
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2.75rem;
+}
+
+.section-top h2 {
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pill-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  color: var(--ink-secondary);
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pill-btn.active,
+.pill-btn:hover {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #fff;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.65rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  border-color: var(--cobalt);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.product-card.hidden-item {
+  display: none;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+}
+
+.cat-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--cobalt);
+}
+
+.warranty-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--amber);
+  background: #fef3c7;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+}
+
+.product-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-title-row h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.product-price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--ink-navy);
+  white-space: nowrap;
+}
+
+.product-card p {
+  color: var(--ink-secondary);
+  font-size: 0.93rem;
+}
+
+@media (max-width: 780px) {
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   5. REVIEWS SECTION (3-COLUMN VERIFIED BUYER STRIP)
+   ========================================================================== */
+.reviews-section {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.review-card {
+  background: var(--bg-slate);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.rating {
+  color: var(--amber);
+  font-size: 1rem;
+}
+
+.item-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.review-card p {
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+}
+
+.buyer-info strong {
+  display: block;
+  font-size: 0.94rem;
+}
+
+.buyer-info span {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 860px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.reviews-grid { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding-bottom: 0.5rem; }
+.reviews-grid::-webkit-scrollbar { display: none; }
+.reviews-grid > .review-card { flex: 0 0 calc((100% - 3rem) / 3); min-width: 0; scroll-snap-align: start; }
+.review-carousel-controls { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
+.review-carousel-button { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-slate); color: var(--cobalt); font-family: var(--font-sans); cursor: pointer; }
+.review-carousel-button:disabled { opacity: 0.35; cursor: default; }
+@media (max-width: 900px) { .reviews-grid > .review-card { flex-basis: calc((100% - 1.5rem) / 2); } }
+@media (max-width: 600px) { .reviews-grid { gap: 1rem; } .reviews-grid > .review-card { flex-basis: 100%; } }
+
+/* ==========================================================================
+   6. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS)
+   ========================================================================== */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--cobalt);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+}
+
+.info-card h3 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cobalt);
+  margin-bottom: 0.65rem;
+}
+
+.info-card p,
+.info-card a {
+  color: var(--ink-navy);
+  text-decoration: none;
+  font-size: 0.96rem;
+}
+
+.info-card a:hover {
+  color: var(--cobalt);
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   7. FOOTER
+   ========================================================================== */
+.site-footer {
+  background: var(--ink-navy);
+  color: #cbd5e1;
+  padding-top: 3rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-footer .brand {
+  color: #fff;
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 0.45rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-nav a:hover {
+  color: #60a5fa;
+}
+
+.footer-base {
+  padding: 1.2rem 0;
+  text-align: center;
+  font-size: 0.84rem;
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   8. FLOATING CONTACT BUTTON (FAB)
+   ========================================================================== */
+.fab-box {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.fab-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+}
+
+.fab-box.open .fab-list {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.fab-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.fab-label {
+  background: var(--ink-navy);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+}
+
+.fab-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.fab-item:hover .fab-icon {
+  transform: scale(1.08);
+}
+
+.fab-wa .fab-icon { background: #25d366; }
+.fab-mail .fab-icon { background: var(--cobalt); }
+.fab-ig .fab-icon { background: #e1306c; }
+
+.fab-trigger {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: var(--cobalt);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 22px rgba(29, 78, 216, 0.3);
+  transition: background 0.2s ease;
+}
+
+.fab-trigger:hover {
+  background: var(--cobalt-dark);
+}
+
+.fab-trigger .icon-close {
+  display: none;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.fab-box.open .fab-trigger .icon-open {
+  display: none;
+}
+
+.fab-box.open .fab-trigger .icon-close {
+  display: block;
+}

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Copper Plate | Modern Bistro &amp; Grill</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="app-shell">
+    <!-- 1. HEADER (FIXED LEFT SIDEBAR RAIL ON DESKTOP / TOP BAR ON MOBILE) -->
+    <header class="side-header" id="siteHeader">
+      <div class="side-header-inner">
+        <a href="#hero" class="brand">
+          <span class="brand-code">EST. 2024</span>
+          <strong>THE COPPER PLATE</strong>
+          <small>BISTRO &amp; GRILL</small>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="side-nav" id="siteNav">
+          <a href="#hero">01 &mdash; Dining Room</a>
+          <a href="#menu">02 &mdash; Kitchen Menu</a>
+          <a href="#reviews">03 &mdash; Reviews</a>
+          <a href="#contact">04 &mdash; Address &amp; Hours</a>
+        </nav>
+
+        <div class="side-meta">
+          <p><strong>Service Hours</strong><br />Tue – Sun<br />12:30 PM – 11:00 PM</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT CANVAS -->
+    <div class="main-canvas">
+      <main>
+        <!-- 2. HERO SLIDER GALLERY (CRISP SPLIT FRAME + UTILITY BAR) -->
+        <section class="hero" id="hero">
+          <div class="hero-frame" id="heroFrame">
+            <!-- Slide 1 -->
+            <article class="hero-slide active">
+              <div class="slide-visual" role="img" aria-label="Minimalist geometric illustration of plated dining course">
+                <svg viewBox="0 0 480 340" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="480" height="340" fill="#1c1f22"/>
+                  <circle cx="240" cy="170" r="105" fill="none" stroke="#9e4b2b" stroke-width="2"/>
+                  <circle cx="240" cy="170" r="72" fill="#f8f8f7"/>
+                  <circle cx="222" cy="156" r="24" fill="#9e4b2b"/>
+                  <circle cx="264" cy="184" r="14" fill="#3d5245"/>
+                </svg>
+              </div>
+
+              <div class="slide-body">
+                <span class="kicker">01 / SEASONAL MENU</span>
+                <h1>Honest Cooking, Sharp Technique &amp; Uncluttered Plates</h1>
+                <p>Daily market produce, dry-aged cuts, and line-caught fish prepared over cast iron and charcoal in a quiet, modern dining room.</p>
+                <a href="#menu" class="btn-copper">View Kitchen Menu</a>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="hero-slide">
+              <div class="slide-visual" role="img" aria-label="Minimalist geometric illustration of dining room architecture">
+                <svg viewBox="0 0 480 340" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="480" height="340" fill="#262a2e"/>
+                  <rect x="80" y="60" width="320" height="220" fill="none" stroke="#e2e2df" stroke-width="1.5"/>
+                  <line x1="186" y1="60" x2="186" y2="280" stroke="#9e4b2b" stroke-width="2"/>
+                  <line x1="293" y1="60" x2="293" y2="280" stroke="#9e4b2b" stroke-width="2"/>
+                </svg>
+              </div>
+
+              <div class="slide-body">
+                <span class="kicker">02 / THE DINING ROOM</span>
+                <h1>44 Seats Designed for Calm Conversation</h1>
+                <p>Spaced solid-ash tables, soft linen acoustics, and warm task lighting built for business lunches and unhurried evening meals.</p>
+                <a href="#contact" class="btn-copper">Hours &amp; Location</a>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="hero-slide">
+              <div class="slide-visual" role="img" aria-label="Minimalist geometric illustration of pastry and dessert course">
+                <svg viewBox="0 0 480 340" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="480" height="340" fill="#2d221e"/>
+                  <polygon points="240,68 355,260 125,260" fill="none" stroke="#c98a5b" stroke-width="2"/>
+                  <circle cx="240" cy="195" r="36" fill="#f8f8f7"/>
+                </svg>
+              </div>
+
+              <div class="slide-body">
+                <span class="kicker">03 / PASTRY &amp; CELLAR</span>
+                <h1>House-Churned Sorbets, Tarts &amp; Botanical Pairings</h1>
+                <p>Every meal finishes with single-origin chocolate desserts, roasted fruit tarts, and zero-proof herbal infusions.</p>
+                <a href="#menu" class="btn-copper">See Dessert List</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="hero-toolbar">
+            <div class="slide-readout">
+              <span id="slideNum">01</span> / <span>03</span>
+            </div>
+
+            <div class="slide-dots" id="slideDots"></div>
+
+            <div class="slide-buttons">
+              <button type="button" id="prevSlide" aria-label="Previous Slide">&larr; Prev</button>
+              <button type="button" id="nextSlide" aria-label="Next Slide">Next &rarr;</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. MENU SECTION (CRISP TABULAR COURSE LIST) -->
+        <section class="menu-section section-block" id="menu">
+          <div class="section-header">
+            <div>
+              <span class="kicker">Kitchen Selection</span>
+              <h2>Lunch &amp; Dinner Menu</h2>
+            </div>
+
+            <div class="menu-tabs" id="menuTabs">
+              <button type="button" class="tab-btn active" data-cat="all">All</button>
+              <button type="button" class="tab-btn" data-cat="starters">Starters</button>
+              <button type="button" class="tab-btn" data-cat="mains">Mains</button>
+              <button type="button" class="tab-btn" data-cat="desserts">Desserts</button>
+            </div>
+          </div>
+
+          <div class="menu-table" id="menuTable">
+            <div class="menu-row" data-cat="starters">
+              <div class="dish-main">
+                <h3>Charred Asparagus &amp; Poached Egg <span class="diet-tag">GF</span></h3>
+                <p>Grilled green spears, brown butter emulsion, toasted sourdough crumbs, and aged hard cheese.</p>
+              </div>
+              <div class="dish-price">&#8377;540</div>
+            </div>
+
+            <div class="menu-row" data-cat="starters">
+              <div class="dish-main">
+                <h3>Seared Scallops &amp; Cauliflower Velout&eacute; <span class="diet-tag">GF</span></h3>
+                <p>Pan-roasted sea scallops, silky roasted cauliflower pur&eacute;e, caper raisin dressing.</p>
+              </div>
+              <div class="dish-price">&#8377;760</div>
+            </div>
+
+            <div class="menu-row" data-cat="mains">
+              <div class="dish-main">
+                <h3>Cast-Iron Roast Chicken &amp; Herb Jus <span class="diet-tag">GF</span></h3>
+                <p>Crisp-skin half spring chicken, confit garlic potatoes, charred baby carrots, thyme reduction.</p>
+              </div>
+              <div class="dish-price">&#8377;980</div>
+            </div>
+
+            <div class="menu-row" data-cat="mains">
+              <div class="dish-main">
+                <h3>Grilled Sea Bass &amp; Crushed Olive Potatoes <span class="diet-tag">GF</span></h3>
+                <p>Line-caught fillet, lemon caper butter, wilted greens, and warm olive-oil crushed potatoes.</p>
+              </div>
+              <div class="dish-price">&#8377;1,140</div>
+            </div>
+
+            <div class="menu-row" data-cat="mains">
+              <div class="dish-main">
+                <h3>Roasted Squash &amp; Sage Ricotta Ravioli <span class="diet-tag">VEG</span></h3>
+                <p>Handmade pasta parcels filled with nutmeg squash and fresh ricotta in toasted hazelnut butter.</p>
+              </div>
+              <div class="dish-price">&#8377;860</div>
+            </div>
+
+            <div class="menu-row" data-cat="desserts">
+              <div class="dish-main">
+                <h3>70% Dark Chocolate Terrine &amp; Sea Salt <span class="diet-tag">VEG</span></h3>
+                <p>Dense dark cacao terrine, espresso cr&egrave;me anglaise, and toasted almond tuile.</p>
+              </div>
+              <div class="dish-price">&#8377;480</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. REVIEWS SECTION (2-COLUMN STRUCTURED LEDGER) -->
+        <section class="reviews-section section-block" id="reviews">
+          <div class="section-header">
+            <div>
+              <span class="kicker">Diner &amp; Critic Notes</span>
+              <h2>Recent Reviews</h2>
+            </div>
+          </div>
+
+          <div class="reviews-ledger">
+            <article class="review-entry">
+              <div class="review-score">5.0 / 5.0 &bull; DINING</div>
+              <p>&ldquo;Zero unnecessary theatrics—just impeccably cooked fish, crisp roast chicken, and a calm room where you can actually hear your table.&rdquo;</p>
+              <div class="reviewer">
+                <strong>Siddharth Sen</strong>
+                <span>Verified Diner</span>
+              </div>
+            </article>
+
+            <article class="review-entry">
+              <div class="review-score">5.0 / 5.0 &bull; SERVICE</div>
+              <p>&ldquo;Pacing between courses is spot on. The charred asparagus starter and dark chocolate terrine are worth coming back for alone.&rdquo;</p>
+              <div class="reviewer">
+                <strong>Ritika Chatterjee</strong>
+                <span>Food Columnist</span>
+              </div>
+            </article>
+
+            <article class="review-entry">
+              <div class="review-score">5.0 / 5.0 &bull; LUNCH</div>
+              <p>&ldquo;Our reliable choice for client lunches. Clean menu, straightforward pricing, and consistent execution every single week.&rdquo;</p>
+              <div class="reviewer">
+                <strong>Vikram Bose</strong>
+                <span>Regular Guest</span>
+              </div>
+            </article>
+
+            <article class="review-entry">
+              <div class="review-score">5.0 / 5.0 &bull; PASTRY</div>
+              <p>&ldquo;The sage ricotta ravioli feels light yet deeply savory, and the espresso anglaise alongside the terrine is balanced to perfection.&rdquo;</p>
+              <div class="reviewer">
+                <strong>Ananya Dutta</strong>
+                <span>Verified Guest</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+        <section class="contact-section section-block" id="contact">
+          <div class="section-header">
+            <div>
+              <span class="kicker">Location &amp; Desk</span>
+              <h2>Address &amp; Contact Information</h2>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-cell">
+              <h3>Restaurant Address</h3>
+              <p>9A Wood Street, Ground Floor<br />Park Street Area, Kolkata 700016</p>
+            </div>
+
+            <div class="contact-cell">
+              <h3>Dining Hours</h3>
+              <p>Tuesday – Sunday: 12:30 PM – 11:00 PM<br />Monday: Closed</p>
+            </div>
+
+            <div class="contact-cell">
+              <h3>Telephone &amp; Email</h3>
+              <p>
+                Phone: <a href="tel:+913340228877">+91 33 4022 8877</a><br />
+                Email: <a href="mailto:desk@thecopperplate.example">desk@thecopperplate.example</a>
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- 6. CLEAR FOOTER -->
+      <footer class="site-footer">
+        <div class="footer-row">
+          <div>
+            <strong>THE COPPER PLATE</strong>
+            <span>Modern Bistro &amp; Grill &bull; Kolkata</span>
+          </div>
+
+          <nav class="footer-links">
+            <a href="#hero">Dining Room</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Address &amp; Hours</a>
+          </nav>
+        </div>
+
+        <div class="footer-legal">
+          <p>&copy; 2026 The Copper Plate Dining. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:desk@thecopperplate.example" class="fab-item fab-mail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Open Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

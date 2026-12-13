@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academy &amp; Institute | Programs, Faculty &amp; Admissions</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" id="brandLogo">
+        <span class="crest" id="brandBadge">EST. 2018</span>
+        <strong id="brandName">AETHELGARD ACADEMY</strong>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Campus</a>
+        <a href="#programs">Programs &amp; Batches</a>
+        <a href="#reviews">Testimonials</a>
+        <a href="#contact">Campus Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (CENTERED BANNER + BOTTOM THUMBNAIL TABS) -->
+    <section class="hero" id="hero">
+      <div class="hero-stage" id="heroStage"></div>
+
+      <div class="container hero-tabs-wrap">
+        <div class="hero-tabs" id="heroTabs" role="tablist" aria-label="Campus Highlights"></div>
+      </div>
+    </section>
+
+    <!-- 3. PROGRAMS & BATCHES SECTION (CONFIGURABLE BY ACADEMY TYPE) -->
+    <section class="programs-section section-pad" id="programs">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="programsEyebrow">Academic &amp; Studio Curriculum</span>
+          <h2 id="programsHeading">Courses, Levels &amp; Batch Schedule</h2>
+        </div>
+
+        <div class="filter-bar" id="programFilters"></div>
+        <div class="programs-grid" id="programsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS / STUDENT & PARENT TESTIMONIALS SECTION -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Student &amp; Parent Voices</span>
+          <h2>Outcomes &amp; Reviews</h2>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="campus-panel">
+          <div class="campus-intro">
+            <span class="eyebrow">Admissions &amp; Visit</span>
+            <h2>Campus Address &amp; Office Hours</h2>
+          </div>
+
+          <div class="campus-grid" id="campusGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong id="footerName">AETHELGARD ACADEMY</strong>
+        <p id="footerTagline">Structured mentorship, small batch sizes, and disciplined practice.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#hero">Campus</a>
+        <a href="#programs">Programs</a>
+        <a href="#reviews">Testimonials</a>
+        <a href="#contact">Campus Info</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p id="footerCopy">&copy; 2026 Aethelgard Academy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-menu" id="fabMenu" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" id="fabWhatsapp" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:admissions@academy.example" class="fab-item fab-mail" id="fabMail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" id="fabInstagram" aria-label="Visit Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Admissions">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

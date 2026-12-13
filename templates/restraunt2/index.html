@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terrace &amp; Vine | Wood-Fired Kitchen &amp; Dining Room</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER (TOP SERVICE RIBBON + CLEAN NAVIGATION BAR) -->
+  <header class="site-header" id="siteHeader">
+    <div class="service-ribbon">
+      <div class="container ribbon-inner">
+        <span>LUNCH &amp; DINNER SERVICE &bull; SEASONAL WOOD-FIRED KITCHEN</span>
+        <span>OPEN TUE &ndash; SUN</span>
+      </div>
+    </div>
+
+    <div class="container header-main">
+      <a href="#hero" class="brand">
+        <span class="brand-icon">&#10022;</span>
+        <strong>TERRACE &amp; VINE</strong>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Dining Room</a>
+        <a href="#menu">Seasonal Menu</a>
+        <a href="#reviews">Guest Notes</a>
+        <a href="#contact">Address &amp; Hours</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (EXPANDING 3-PANEL ACCORDION GALLERY) -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="accordion-gallery" id="accordionGallery">
+          <!-- Panel 1 -->
+          <article class="acc-panel active" data-index="0">
+            <div class="acc-art" role="img" aria-label="Minimalist illustration of hearth fire and warm dining table">
+              <svg viewBox="0 0 600 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="hearthGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#2c4437"/>
+                    <stop offset="55%" stop-color="#1f3329"/>
+                    <stop offset="100%" stop-color="#132019"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="420" fill="url(#hearthGrad)"/>
+                <circle cx="430" cy="180" r="115" fill="#b85435" opacity="0.82"/>
+                <circle cx="430" cy="180" r="65" fill="#e6b566" opacity="0.85"/>
+                <path d="M310 310 Q430 245 550 310" fill="none" stroke="#f6f4ef" stroke-width="2" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="acc-label">01 &bull; THE HEARTH</div>
+            <div class="acc-content">
+              <span class="kicker">WOOD-FIRED KITCHEN</span>
+              <h1>Seasonal Ingredients Cooked Over Open Ember</h1>
+              <p>Hand-harvested produce, line-caught seafood, and slow-roasted meats finished over seasoned fruitwood in an open dining room.</p>
+              <a href="#menu" class="btn-terracotta">Explore Menu</a>
+            </div>
+          </article>
+
+          <!-- Panel 2 -->
+          <article class="acc-panel" data-index="1">
+            <div class="acc-art" role="img" aria-label="Minimalist illustration of botanical garden terrace">
+              <svg viewBox="0 0 600 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="vineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#486352"/>
+                    <stop offset="100%" stop-color="#1e3127"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="420" fill="url(#vineGrad)"/>
+                <ellipse cx="420" cy="190" rx="85" ry="130" fill="#c58f36" opacity="0.45"/>
+                <ellipse cx="455" cy="210" rx="65" ry="105" fill="#f6f4ef" opacity="0.22"/>
+              </svg>
+            </div>
+            <div class="acc-label">02 &bull; GARDEN TERRACE</div>
+            <div class="acc-content">
+              <span class="kicker">OUTDOOR COURTYARD</span>
+              <h1>Lantern-Lit Terrace Tables Surrounded by Greenery</h1>
+              <p>Dine under the open evening sky with botanical zero-proof pairings, warm flatbreads, and shared seasonal plates.</p>
+              <a href="#menu" class="btn-terracotta">View Dinner Plates</a>
+            </div>
+          </article>
+
+          <!-- Panel 3 -->
+          <article class="acc-panel" data-index="2">
+            <div class="acc-art" role="img" aria-label="Minimalist illustration of chef tasting counter">
+              <svg viewBox="0 0 600 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="cellarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#5c3629"/>
+                    <stop offset="100%" stop-color="#221916"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="420" fill="url(#cellarGrad)"/>
+                <rect x="330" y="95" width="180" height="220" rx="90" fill="none" stroke="#e6b566" stroke-width="2" opacity="0.7"/>
+                <circle cx="420" cy="205" r="48" fill="#b85435" opacity="0.85"/>
+              </svg>
+            </div>
+            <div class="acc-label">03 &bull; CHEF&rsquo;S COUNTER</div>
+            <div class="acc-content">
+              <span class="kicker">PRIVATE &amp; GROUP DINING</span>
+              <h1>An Intimate 12-Seat Counter Facing the Pass</h1>
+              <p>Watch every plate come off the grill up close, ideal for celebratory dinners and unhurried evening gatherings.</p>
+              <a href="#contact" class="btn-terracotta">Hours &amp; Location</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-bar">
+          <span class="gallery-hint" id="galleryStatus">01 / 03 &mdash; THE HEARTH</span>
+          <div class="gallery-btns">
+            <button type="button" id="prevPanel" aria-label="Previous Panel">&larr;</button>
+            <button type="button" id="nextPanel" aria-label="Next Panel">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU SECTION (CHEF'S FEATURE STRIP + FILTERABLE 2-COLUMN DISH BOARD) -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="menu-top">
+          <div>
+            <span class="kicker">Harvest &amp; Hearth</span>
+            <h2>Seasonal Kitchen Menu</h2>
+          </div>
+
+          <div class="menu-filters" id="menuFilters">
+            <button type="button" class="filter-btn active" data-cat="all">All Courses</button>
+            <button type="button" class="filter-btn" data-cat="small">Small Plates</button>
+            <button type="button" class="filter-btn" data-cat="hearth">Main Plates</button>
+            <button type="button" class="filter-btn" data-cat="sweet">Desserts</button>
+          </div>
+        </div>
+
+        <!-- Chef's Tasting Highlight Strip -->
+        <div class="chef-strip">
+          <div class="chef-strip-badge">CHEF&rsquo;S TABLE FEATURE</div>
+          <p><strong>Four-Course Harvest Tasting Menu</strong> &mdash; Wood-fired flatbread, charred leek &amp; ricotta, ember-roasted sea bass or wild mushroom risotto, and smoked honey tart.</p>
+          <span class="chef-strip-price">&#8377;2,100 / guest</span>
+        </div>
+
+        <div class="dish-grid" id="dishGrid">
+          <article class="dish-card" data-cat="small">
+            <div class="dish-head">
+              <h3>Wood-Fired Sourdough &amp; Cultured Herb Butter</h3>
+              <strong>&#8377;380</strong>
+            </div>
+            <p>Blistered country loaf baked in our stone oven with sea salt, roasted garlic, and chive butter.</p>
+          </article>
+
+          <article class="dish-card" data-cat="small">
+            <div class="dish-head">
+              <h3>Charred Baby Leeks &amp; Whipped Ricotta</h3>
+              <strong>&#8377;560</strong>
+            </div>
+            <p>Ember-roasted leeks over lemon ricotta, toasted hazelnuts, and aged balsamic glaze.</p>
+          </article>
+
+          <article class="dish-card" data-cat="hearth">
+            <div class="dish-head">
+              <h3>Hearth-Roasted Sea Bass &amp; Fennel Broth</h3>
+              <strong>&#8377;1,150</strong>
+            </div>
+            <p>Crisp-skinned fillet, saffron-fennel emulsion, charred baby potatoes, and dill oil.</p>
+          </article>
+
+          <article class="dish-card" data-cat="hearth">
+            <div class="dish-head">
+              <h3>Slow-Braised Short Rib &amp; Parsnip Pur&eacute;e</h3>
+              <strong>&#8377;1,280</strong>
+            </div>
+            <p>12-hour braised beef short rib, silky roasted parsnip cream, and pickled shallots.</p>
+          </article>
+
+          <article class="dish-card" data-cat="hearth">
+            <div class="dish-head">
+              <h3>Wild Forest Mushroom &amp; Thyme Risotto</h3>
+              <strong>&#8377;890</strong>
+            </div>
+            <p>Aged carnaroli rice folded with roasted mushrooms, aged hard cheese, and black pepper.</p>
+          </article>
+
+          <article class="dish-card" data-cat="sweet">
+            <div class="dish-head">
+              <h3>Burnt Honey &amp; Roasted Fig Tart</h3>
+              <strong>&#8377;490</strong>
+            </div>
+            <p>Crisp almond pastry shell, wildflower honey custard, fresh figs, and cr&egrave;me fra&icirc;che.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION (EDITORIAL PULL-QUOTE RIBBON) -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-center">
+          <span class="kicker">Diner &amp; Press Notes</span>
+          <h2>Words From Our Table</h2>
+        </div>
+
+        <div class="quotes-row">
+          <article class="quote-box">
+            <div class="quote-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Warm candlelight, deeply flavorful wood-fired cooking, and service that feels genuinely attentive without ever hovering.&rdquo;</p>
+            <footer>
+              <strong>Ananya Banerjee</strong>
+              <span>Verified Diner</span>
+            </footer>
+          </article>
+
+          <article class="quote-box">
+            <div class="quote-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;The charred leeks with whipped ricotta and the hearth-roasted sea bass are standout plates. A calm, lush dining room.&rdquo;</p>
+            <footer>
+              <strong>Rohan Chatterjee</strong>
+              <span>Food &amp; Hospitality Writer</span>
+            </footer>
+          </article>
+
+          <article class="quote-box">
+            <div class="quote-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Our go-to spot for slow weekend dinners on the terrace. Every course arrives balanced, seasonal, and thoughtfully plated.&rdquo;</p>
+            <footer>
+              <strong>Priya Malhotra</strong>
+              <span>Regular Guest</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="section-center">
+          <span class="kicker">Plan Your Visit</span>
+          <h2>Address &amp; Direct Contact</h2>
+        </div>
+
+        <div class="directory-grid">
+          <div class="dir-card">
+            <h3>Restaurant Address</h3>
+            <p>16 Ballygunge Circular Road<br />Ground Floor, Kolkata 700019</p>
+          </div>
+
+          <div class="dir-card">
+            <h3>Dining Hours</h3>
+            <p>Tuesday – Friday: 12:30 PM – 3:30 PM &amp; 6:30 PM – 11:30 PM<br />Saturday – Sunday: 12:30 PM – 11:30 PM<br />Monday: Closed</p>
+          </div>
+
+          <div class="dir-card">
+            <h3>Direct Telephone &amp; Mail</h3>
+            <p>
+              Phone: <a href="tel:+913340112233">+91 33 4011 2233</a><br />
+              Email: <a href="mailto:table@terraceandvine.example">table@terraceandvine.example</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand"><span class="brand-icon">&#10022;</span> <strong>TERRACE &amp; VINE</strong></a>
+        <p>Seasonal Wood-Fired Kitchen &amp; Garden Dining Room.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#hero">Dining Room</a>
+        <a href="#menu">Seasonal Menu</a>
+        <a href="#reviews">Guest Notes</a>
+        <a href="#contact">Address &amp; Hours</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Terrace &amp; Vine Dining. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:table@terraceandvine.example" class="fab-item fab-mail" aria-label="Send Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Open Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

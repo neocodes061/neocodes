@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltNet | Cyber Café &amp; Digital Lounge</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>VOLT<span>NET</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Zones</a>
+        <a href="#menu">Rates &amp; Snacks</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" id="heroSlides">
+        <div class="slide active">
+          <div class="container slide-layout">
+            <div class="slide-content">
+              <span class="badge-tag">1 GBPS LEASED LINE &bull; RTX TERMINALS</span>
+              <h1>High-Speed Browsing, Pro Gaming &amp; Instant Digital Services</h1>
+              <p>Walk-in PC stations, ultra-low latency fiber internet, high-speed laser printing, and chilled energy drinks open late every night.</p>
+              <div class="hero-btns">
+                <a href="#menu" class="btn-cyan">Check Hourly Rates</a>
+                <a href="#contact" class="btn-outline">Store Timings</a>
+              </div>
+            </div>
+            <div class="slide-panel panel-1">
+              <div class="panel-hud">
+                <span>PING: 4ms</span>
+                <span>DOWN: 980 Mbps</span>
+                <span>UP: 940 Mbps</span>
+              </div>
+              <div class="panel-center">
+                <strong>ARENA 01</strong>
+                <p>240Hz Esports &amp; Streaming Rigs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="container slide-layout">
+            <div class="slide-content">
+              <span class="badge-tag">WORKSTATIONS &bull; EXAM &amp; FORM PORTAL</span>
+              <h1>Quiet Browsing Booths &amp; Express Print Counter</h1>
+              <p>Need a reliable desktop for online applications, video interviews, scanning, or colour duplex printing? Instant login with zero wait.</p>
+              <div class="hero-btns">
+                <a href="#menu" class="btn-cyan">Print &amp; PC Tariff</a>
+                <a href="#reviews" class="btn-outline">User Feedback</a>
+              </div>
+            </div>
+            <div class="slide-panel panel-2">
+              <div class="panel-hud">
+                <span>SCAN: 1200 DPI</span>
+                <span>PRINT: A4 / A3</span>
+                <span>BACKUP: UPS</span>
+              </div>
+              <div class="panel-center">
+                <strong>ZONE 02</strong>
+                <p>Browsing &amp; Document Stations</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="container slide-layout">
+            <div class="slide-content">
+              <span class="badge-tag">NIGHT PASSES &bull; SNACK BAR</span>
+              <h1>Late-Night LAN Sessions &amp; Café Fuel</h1>
+              <p>Grab a 3-hour or overnight pass with iced cold coffee, loaded fries, and sandwiches delivered straight to your terminal.</p>
+              <div class="hero-btns">
+                <a href="#menu" class="btn-cyan">View Combo Packs</a>
+                <a href="#contact" class="btn-outline">Find Us</a>
+              </div>
+            </div>
+            <div class="slide-panel panel-3">
+              <div class="panel-hud">
+                <span>OPEN: 9 AM – 1 AM</span>
+                <span>AC LOUNGE</span>
+                <span>SNACK BAR</span>
+              </div>
+              <div class="panel-center">
+                <strong>ZONE 03</strong>
+                <p>Night Owl Combos &amp; Café Counter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container slider-footer">
+        <div class="slider-dots" id="sliderDots"></div>
+        <div class="slider-arrows">
+          <button type="button" id="prevSlide" aria-label="Previous Slide">&#10094;</button>
+          <button type="button" id="nextSlide" aria-label="Next Slide">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TARIFF & SNACKS MENU SECTION -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pay-As-You-Go &amp; Combos</span>
+          <h2>Cyber Rates, Print Services &amp; Snacks</h2>
+        </div>
+
+        <div class="menu-tabs" id="menuTabs">
+          <button type="button" class="tab-btn active" data-category="all">All Rates</button>
+          <button type="button" class="tab-btn" data-category="pc">PC &amp; Gaming</button>
+          <button type="button" class="tab-btn" data-category="print">Print &amp; Scan</button>
+          <button type="button" class="tab-btn" data-category="snacks">Café Counter</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="pc">
+            <div class="card-top">
+              <h3>Standard Browsing Terminal</h3>
+              <span class="price">&#8377;60 / hr</span>
+            </div>
+            <p>24-inch Full HD display, Core i5 workstation, 1 Gbps fiber internet, webcam &amp; headset included.</p>
+          </article>
+
+          <article class="menu-card" data-category="pc">
+            <div class="card-top">
+              <h3>Pro Gaming Rig (RTX 4060)</h3>
+              <span class="price">&#8377;120 / hr</span>
+            </div>
+            <p>240Hz 1ms monitor, mechanical keyboard, lightweight gaming mouse, and pre-installed popular titles.</p>
+          </article>
+
+          <article class="menu-card" data-category="pc">
+            <div class="card-top">
+              <h3>3-Hour Power Pack + Cold Coffee</h3>
+              <span class="price">&#8377;299</span>
+            </div>
+            <p>Three uninterrupted hours on any standard or gaming PC bundled with a tall house cold coffee.</p>
+          </article>
+
+          <article class="menu-card" data-category="print">
+            <div class="card-top">
+              <h3>Laser Print &amp; High-Speed Scan</h3>
+              <span class="price">&#8377;5 / page</span>
+            </div>
+            <p>Crisp B&amp;W laser prints (&#8377;5), vibrant colour prints (&#8377;15), PDF scanning, and spiral binding.</p>
+          </article>
+
+          <article class="menu-card" data-category="snacks">
+            <div class="card-top">
+              <h3>Hazelnut Cold Coffee &amp; Fries</h3>
+              <span class="price">&#8377;160</span>
+            </div>
+            <p>Chilled espresso shake served alongside peri-peri salted fries right at your desk.</p>
+          </article>
+
+          <article class="menu-card" data-category="snacks">
+            <div class="card-top">
+              <h3>Grilled Chicken / Paneer Melt</h3>
+              <span class="price">&#8377;140</span>
+            </div>
+            <p>Toasted panini with herbed cheese, jalapeños, and house garlic dip—zero mess while typing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Verified Visitors</span>
+          <h2>What Our Regulars Say</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Zero packet loss and actual 240Hz monitors that are clean and well-maintained. Easily the best cyber lounge in the area."</p>
+            <div class="reviewer">
+              <strong>Ayan Chakraborty</strong>
+              <span>Competitive Gamer</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Came in for urgent document scanning and ended up staying two hours to finish work. Super fast internet and friendly staff."</p>
+            <div class="reviewer">
+              <strong>Priyanka Bose</strong>
+              <span>Freelance Consultant</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The 3-hour combo with cold coffee is unbeatable value. Full power backup means no interruptions even during monsoons."</p>
+            <div class="reviewer">
+              <strong>Sourav Ghosh</strong>
+              <span>Engineering Student</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Walk In Today</span>
+          <h2>Address &amp; Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3>Store Address</h3>
+            <p>114 Rashbehari Avenue, 1st Floor<br />Near Triangular Park, Kolkata 700029</p>
+          </div>
+
+          <div class="contact-box">
+            <h3>Opening Hours</h3>
+            <p>Monday – Saturday: 9:00 AM – 1:00 AM<br />Sunday: 10:00 AM – 12:00 AM</p>
+          </div>
+
+          <div class="contact-box">
+            <h3>Desk Phone &amp; Email</h3>
+            <p>
+              Phone: <a href="tel:+919830177889">+91 98301 77889</a><br />
+              Email: <a href="mailto:support@voltnetcyber.example">support@voltnetcyber.example</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand"><span class="brand-dot"></span>VOLT<span>NET</span></a>
+        <p>1 Gbps Cyber Café, Pro Gaming Terminals, Print Hub &amp; Snack Bar.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#hero">Zones</a>
+        <a href="#menu">Rates &amp; Snacks</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 VoltNet Cyber Café. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-container" id="fabContainer">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:support@voltnetcyber.example" class="fab-item fab-mail" aria-label="Send Mail">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Open Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

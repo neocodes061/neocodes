@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron &amp; Ember | Contemporary Indian Dining</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">&#9670;</span> SAFFRON <em>&amp;</em> EMBER
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Experience</a>
+        <a href="#menu">Tasting &amp; Menu</a>
+        <a href="#reviews">Critics &amp; Guests</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Slider Gallery -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" id="heroSlides">
+        <div class="slide slide-1 active">
+          <div class="container slide-grid">
+            <div class="slide-text">
+              <p class="eyebrow">Wood-Fired Heritage</p>
+              <h1>Where Ancient Spice Meets Open Flame</h1>
+              <p class="lead">Seasonal regional plates cooked over tamarind wood and charcoal in an intimate evening setting.</p>
+              <a href="#menu" class="btn-gold">View Dinner Menu</a>
+            </div>
+            <div class="slide-visual" aria-hidden="true">
+              <div class="arch-frame frame-amber">
+                <span>COURSE I &bull; CHARCOAL &amp; SAFFRON</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide slide-2">
+          <div class="container slide-grid">
+            <div class="slide-text">
+              <p class="eyebrow">Chef's Table &amp; Cellar</p>
+              <h1>Seven-Course Evening Degustation</h1>
+              <p class="lead">Curated coastal seafood, heirloom grains, and slow-braised classics paired with botanical infusions.</p>
+              <a href="#menu" class="btn-gold">Explore Courses</a>
+            </div>
+            <div class="slide-visual" aria-hidden="true">
+              <div class="arch-frame frame-crimson">
+                <span>COURSE II &bull; COASTAL HARVEST</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide slide-3">
+          <div class="container slide-grid">
+            <div class="slide-text">
+              <p class="eyebrow">Private Dining Room</p>
+              <h1>Candlelit Evenings on Camac Street</h1>
+              <p class="lead">Designed for unhurried celebrations, business dinners, and intimate late-evening gatherings.</p>
+              <a href="#contact" class="btn-gold">Hours &amp; Address</a>
+            </div>
+            <div class="slide-visual" aria-hidden="true">
+              <div class="arch-frame frame-emerald">
+                <span>COURSE III &bull; MIDNIGHT LOUNGE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-controls">
+        <div class="slide-counter">
+          <span id="currentSlideNum">01</span>
+          <span class="divider">/</span>
+          <span id="totalSlideNum">03</span>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+        <div class="slider-arrows">
+          <button class="slider-btn" id="prevSlide" aria-label="Previous Slide">&#8592;</button>
+          <button class="slider-btn" id="nextSlide" aria-label="Next Slide">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Seasonal Selection</p>
+          <h2>Dinner Menu</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="menu-tabs" id="menuTabs">
+          <button class="tab-btn active" data-category="all">Full Menu</button>
+          <button class="tab-btn" data-category="starters">Small Plates</button>
+          <button class="tab-btn" data-category="mains">From the Hearth</button>
+          <button class="tab-btn" data-category="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-list" id="menuList">
+          <article class="menu-row" data-category="starters">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>Charred Scallop &amp; Kokum Butter</h3>
+                <span class="tag">GF</span>
+              </div>
+              <p>Pan-seared sea scallops, coastal kokum glaze, crispy curry leaf, and puffed black rice.</p>
+            </div>
+            <div class="menu-price">&#8377;780</div>
+          </article>
+
+          <article class="menu-row" data-category="starters">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>Smoked Burrata &amp; Fig Chaat</h3>
+                <span class="tag">VEG</span>
+              </div>
+              <p>Hand-pulled burrata, roasted black figs, tamarind reduction, and spiced pistachio crumble.</p>
+            </div>
+            <div class="menu-price">&#8377;640</div>
+          </article>
+
+          <article class="menu-row" data-category="mains">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>24-Hour Saffron Lamb Shank</h3>
+                <span class="tag">SIGNATURE</span>
+              </div>
+              <p>Slow-braised in Kashmiri saffron jus, served with bone-marrow naan and pickled shallots.</p>
+            </div>
+            <div class="menu-price">&#8377;1,250</div>
+          </article>
+
+          <article class="menu-row" data-category="mains">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>Tamarind Wood-Fired Black Cod</h3>
+                <span class="tag">GF</span>
+              </div>
+              <p>Mustard-seed crusted fillet, raw mango moilee emulsion, and charred baby bok choy.</p>
+            </div>
+            <div class="menu-price">&#8377;1,180</div>
+          </article>
+
+          <article class="menu-row" data-category="mains">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>Morel &amp; Black Truffle Pulao</h3>
+                <span class="tag">VEG</span>
+              </div>
+              <p>Aged Gobindobhog rice, wild Himalayan gucchi mushrooms, burnt garlic raita.</p>
+            </div>
+            <div class="menu-price">&#8377;960</div>
+          </article>
+
+          <article class="menu-row" data-category="desserts">
+            <div class="menu-info">
+              <div class="menu-title-line">
+                <h3>Cardamom &amp; Dark Chocolate Torte</h3>
+                <span class="tag">VEG</span>
+              </div>
+              <p>72% single-estate Idukki cacao ganache, green cardamom anglaise, 24k gold leaf.</p>
+            </div>
+            <div class="menu-price">&#8377;520</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Acclaim &amp; Impressions</p>
+          <h2>Guest Reviews</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <span class="quote-mark">&ldquo;</span>
+            <p>An extraordinary balance of restraint and depth. The 24-hour saffron lamb shank and smoked burrata are unforgettable.</p>
+            <div class="reviewer">
+              <strong>Vikramaditya Sen</strong>
+              <span>Culinary Critic &bull; 5.0 &#9733;</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <span class="quote-mark">&ldquo;</span>
+            <p>Dimly lit, impeccably paced service, and flavors that feel rooted yet completely modern. Easily our favourite anniversary spot.</p>
+            <div class="reviewer">
+              <strong>Nandini Chatterjee</strong>
+              <span>Verified Diner &bull; 5.0 &#9733;</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <span class="quote-mark">&ldquo;</span>
+            <p>Every dish arrives with quiet drama. The black cod in mango moilee alone is worth booking a table a week ahead.</p>
+            <div class="reviewer">
+              <strong>Arjun Malhotra</strong>
+              <span>Hospitality Columnist &bull; 5.0 &#9733;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Last Section: Address & Contact Info Only (No Forms, No Social Links) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Plan Your Evening</p>
+          <h2>Address &amp; Contact</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="contact-panel">
+          <div class="contact-item">
+            <span class="contact-label">Address</span>
+            <p>18 Camac Street, Level 2<br />Elgin, Kolkata 700017</p>
+          </div>
+
+          <div class="contact-divider"></div>
+
+          <div class="contact-item">
+            <span class="contact-label">Dining Hours</span>
+            <p>Tuesday – Sunday: 6:30 PM – 11:30 PM<br />Monday: Closed</p>
+          </div>
+
+          <div class="contact-divider"></div>
+
+          <div class="contact-item">
+            <span class="contact-label">Reservations Desk</span>
+            <p>
+              <a href="tel:+913340008899">+91 33 4000 8899</a><br />
+              <a href="mailto:desk@saffronandember.example">desk@saffronandember.example</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clear Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand"><span class="brand-mark">&#9670;</span> SAFFRON <em>&amp;</em> EMBER</a>
+        <p>Contemporary Wood-Fired Indian Dining &bull; Est. 2024</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Experience</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Saffron &amp; Ember Hospitality. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Button (Unfolds into WhatsApp, Mail, Instagram) -->
+  <div class="fab-container" id="fabContainer">
+    <div class="fab-options" id="fabOptions" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item" aria-label="Message on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:desk@saffronandember.example" class="fab-item" aria-label="Email Concierge">
+        <span class="fab-label">Email</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item" aria-label="Follow on Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Contact Concierge">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

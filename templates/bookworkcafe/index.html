@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter &amp; Cup | Book &amp; Quiet Work Café</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER (CENTERED EDITORIAL MASTHEAD) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-stack">
+      <div class="header-top">
+        <a href="#hero" class="brand">
+          <span class="brand-sub">EST. 2023 &bull; READING ROOM &amp; ESPRESSO</span>
+          <strong>CHAPTER &amp; CUP</strong>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#hero">Reading Rooms</a>
+        <a href="#menu">Seat Passes &amp; Menu</a>
+        <a href="#reviews">Reader Notes</a>
+        <a href="#contact">Address &amp; Hours</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER GALLERY (LEFT CHAPTER SPINE + FRAMED PANORAMA) -->
+    <section class="hero" id="hero">
+      <div class="container hero-frame">
+        <aside class="chapter-spine" id="chapterSpine" aria-label="Gallery Chapters">
+          <button type="button" class="spine-btn active" data-slide="0">
+            <span class="spine-num">I</span>
+            <span class="spine-label">Quiet Study</span>
+          </button>
+          <button type="button" class="spine-btn" data-slide="1">
+            <span class="spine-num">II</span>
+            <span class="spine-label">Book Alcoves</span>
+          </button>
+          <button type="button" class="spine-btn" data-slide="2">
+            <span class="spine-num">III</span>
+            <span class="spine-label">Pour-Over Bar</span>
+          </button>
+        </aside>
+
+        <div class="hero-stage" id="heroStage">
+          <article class="stage-slide active">
+            <div class="stage-visual">
+              <img src="https://unsplash.com" alt="Warm wooden study tables with reading lamps and books" />
+            </div>
+            <div class="stage-caption">
+              <div>
+                <p class="eyebrow">Chapter I &bull; Acoustic Focus Tables</p>
+                <h1>Rent a Sunlit Seat, Plug In &amp; Work Without Noise</h1>
+                <p>Dedicated power sockets, 250 Mbps fiber Wi-Fi, ergonomic oak chairs, and bottomless filter coffee in a phone-silent room.</p>
+              </div>
+              <a href="#menu" class="btn-terracotta">View Seat Passes</a>
+            </div>
+          </article>
+
+          <article class="stage-slide">
+            <div class="stage-visual">
+              <img src="https://unsplash.com" alt="Cozy bookstore cafe shelves filled with novels and art books" />
+            </div>
+            <div class="stage-caption">
+              <div>
+                <p class="eyebrow">Chapter II &bull; 2,000+ Curated Volumes</p>
+                <h1>Read for Hours Surrounded by Floor-to-Ceiling Shelves</h1>
+                <p>Pick any paperback, essay collection, or design monograph from our library wall while you sip warm cardamom cappuccino.</p>
+              </div>
+              <a href="#menu" class="btn-terracotta">Explore Café Menu</a>
+            </div>
+          </article>
+
+          <article class="stage-slide">
+            <div class="stage-visual">
+              <img src="https://unsplash.com" alt="Artisan pour over coffee and freshly baked croissant on wooden tray" />
+            </div>
+            <div class="stage-caption">
+              <div>
+                <p class="eyebrow">Chapter III &bull; Slow Brew &amp; Bakery</p>
+                <h1>Small-Batch Roasts &amp; Warm Sourdough All Day</h1>
+                <p>Single-origin Chikmagalur pour-overs, cold brews, and flaky croissants served quietly right to your desk.</p>
+              </div>
+              <a href="#contact" class="btn-terracotta">Plan Your Visit</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU & SEAT PASSES (STICKY LEFT RAIL + EDITORIAL INDEX LIST) -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="container menu-layout">
+        <aside class="menu-sidebar">
+          <p class="eyebrow">Index &amp; Tariff</p>
+          <h2>Seat Passes &amp; Café Menu</h2>
+          <p class="sidebar-note">Every seat rental includes high-speed Wi-Fi, individual desk power, and complimentary library access.</p>
+
+          <div class="sidebar-filters" id="menuFilters">
+            <button type="button" class="rail-btn active" data-filter="all">Complete Index (06)</button>
+            <button type="button" class="rail-btn" data-filter="passes">Desk &amp; Reading Passes</button>
+            <button type="button" class="rail-btn" data-filter="brews">Coffee &amp; Tea</button>
+            <button type="button" class="rail-btn" data-filter="bakery">Quiet Desk Bites</button>
+          </div>
+        </aside>
+
+        <div class="menu-index" id="menuIndex">
+          <article class="index-entry" data-category="passes">
+            <div class="entry-head">
+              <span class="entry-num">01</span>
+              <h3>2-Hour Reading &amp; Laptop Seat</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;199</strong>
+            </div>
+            <p>Reserved oak desk in the quiet zone, 250 Mbps Wi-Fi, dual AC/USB-C outlets, and full bookshelf access.</p>
+          </article>
+
+          <article class="index-entry" data-category="passes">
+            <div class="entry-head">
+              <span class="entry-num">02</span>
+              <h3>Full-Day Deep Work Pass + Coffee</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;499</strong>
+            </div>
+            <p>Up to 8 hours of uninterrupted seating, personal locker cubby, plus one handcrafted espresso or pour-over.</p>
+          </article>
+
+          <article class="index-entry" data-category="brews">
+            <div class="entry-head">
+              <span class="entry-num">03</span>
+              <h3>Bottomless Estate Filter Coffee</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;170</strong>
+            </div>
+            <p>Medium-dark Baba Budangiri roast brewed fresh with two complimentary warm refills at your table.</p>
+          </article>
+
+          <article class="index-entry" data-category="brews">
+            <div class="entry-head">
+              <span class="entry-num">04</span>
+              <h3>Spiced Cinnamon &amp; Honey Cortado</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;210</strong>
+            </div>
+            <p>Equal parts double ristretto and silky steamed milk finished with wildflower honey and Ceylon cinnamon.</p>
+          </article>
+
+          <article class="index-entry" data-category="bakery">
+            <div class="entry-head">
+              <span class="entry-num">05</span>
+              <h3>Brown Butter Banana &amp; Walnut Loaf</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;160</strong>
+            </div>
+            <p>Warm toasted slice served with whipped salted butter—crumb-free and easy to enjoy while reading.</p>
+          </article>
+
+          <article class="index-entry" data-category="bakery">
+            <div class="entry-head">
+              <span class="entry-num">06</span>
+              <h3>Smoked Cheddar &amp; Caramelized Onion Toastie</h3>
+              <span class="entry-dots"></span>
+              <strong class="entry-price">&#8377;260</strong>
+            </div>
+            <p>Artisan country sourdough pressed golden with aged cheddar, thyme onions, and house tomato relish.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION (FEATURED SPOTLIGHT + MARGIN NOTES) -->
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-banner">
+          <p class="eyebrow">Reader &amp; Member Impressions</p>
+          <h2>Notes Left in the Margin</h2>
+        </div>
+
+        <div class="reviews-split">
+          <blockquote class="featured-review">
+            <span class="featured-tag">FEATURED REGULAR</span>
+            <p>&ldquo;Finally a café built for people who actually want to read or get deep work done. Warm table lamps, zero loud music, reliable Wi-Fi, and coffee that rivals specialty roasters.&rdquo;</p>
+            <footer>
+              <strong>Anirban Sengupta</strong>
+              <span>Author &amp; Independent Researcher</span>
+            </footer>
+          </blockquote>
+
+          <div class="margin-notes">
+            <article class="note-item">
+              <p>&ldquo;I buy the full-day pass twice a week to write. Having plugs at every seat and quiet library shelves around you changes your entire focus.&rdquo;</p>
+              <span><strong>Tania Chatterjee</strong> &mdash; UX Writer</span>
+            </article>
+
+            <article class="note-item">
+              <p>&ldquo;Their cinnamon cortado and brown butter walnut loaf are unmatched. You never feel pressured to leave once your cup is empty.&rdquo;</p>
+              <span><strong>Karan Kapoor</strong> &mdash; Architect</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LAST SECTION: ADDRESS & CONTACT INFO ONLY (NO FORMS, NO SOCIAL LINKS) -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="colophon-box">
+          <div class="colophon-header">
+            <p class="eyebrow">Colophon &amp; Location</p>
+            <h2>Address &amp; Direct Contact</h2>
+          </div>
+
+          <dl class="colophon-list">
+            <div class="colophon-row">
+              <dt>Reading Room Address</dt>
+              <dd>19 Lake Terrace, Ground Floor, Ballygunge, Kolkata 700029</dd>
+            </div>
+
+            <div class="colophon-row">
+              <dt>Opening Hours</dt>
+              <dd>Tuesday – Sunday: 8:30 AM – 10:00 PM &bull; Monday: Closed</dd>
+            </div>
+
+            <div class="colophon-row">
+              <dt>Telephone</dt>
+              <dd><a href="tel:+919830566778">+91 98305 66778</a></dd>
+            </div>
+
+            <div class="colophon-row">
+              <dt>Electronic Mail</dt>
+              <dd><a href="mailto:hello@chapterandcup.example">hello@chapterandcup.example</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CLEAR FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#hero" class="footer-title">CHAPTER &amp; CUP</a>
+        <p>Quiet Reading Rooms, Coworking Desks &amp; Specialty Coffee.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Reading Rooms</a>
+        <a href="#menu">Seat Passes &amp; Menu</a>
+        <a href="#reviews">Reader Notes</a>
+        <a href="#contact">Address &amp; Hours</a>
+      </nav>
+    </div>
+    <div class="container footer-copy">
+      <p>&copy; 2026 Chapter &amp; Cup Book &amp; Work Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 7. FLOATING CONTACT BUTTON (UNFOLDS INTO WHATSAPP, MAIL, INSTAGRAM) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-menu" id="fabMenu" aria-hidden="true">
+      <a href="https://wa.me" target="_blank" rel="noopener" class="fab-item fab-wa" aria-label="Chat on WhatsApp">
+        <span class="fab-label">WhatsApp</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:hello@chapterandcup.example" class="fab-item fab-mail" aria-label="Send an Email">
+        <span class="fab-label">Mail</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="fab-item fab-ig" aria-label="Visit Instagram">
+        <span class="fab-label">Instagram</span>
+        <span class="fab-icon">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button type="button" class="fab-trigger" id="fabTrigger" aria-expanded="false" aria-label="Open Contact Options">
+      <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      <span class="icon-close">&times;</span>
+    </button>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
