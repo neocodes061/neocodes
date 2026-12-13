@@ -43,13 +43,16 @@ nav {
   justify-content: center;
   gap: 2.5rem;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.3s;
+  transition: opacity 0.3s, visibility 0s linear 0.3s;
 }
 
 .mobile-nav.active {
   opacity: 1;
+  visibility: visible;
   pointer-events: all;
+  transition-delay: 0s;
 }
 
 .mobile-nav a {
@@ -187,6 +190,21 @@ nav {
   max-width: 920px;
 }
 
+.pricing-offer-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 3rem auto 0;
+}
+
+.pricing-offer-layout .pricing-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: none;
+  margin: 0;
+}
+
 .custom-plan {
   max-width: 820px;
   margin-top: 1.5rem;
@@ -197,6 +215,14 @@ nav {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
+}
+
+.pricing-offer-layout .custom-plan {
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  position: sticky;
+  top: 6rem;
 }
 
 .custom-plan h3 {
@@ -251,6 +277,22 @@ nav {
 .estimator-configurator { display: grid; gap: 1rem; }
 .estimator-configurator > div { min-width: 0; }
 .estimator-addons { display: grid; gap: 0.7rem; }
+
+.custom-features-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: var(--dark2);
+}
+
+.custom-features-cta h2 {
+  margin-bottom: 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.custom-features-cta p { color: rgba(255, 255, 255, 0.65); }
 
 /* --- Demos Section (DARK) --- */
 .demos-section { background: var(--dark); }
@@ -332,10 +374,13 @@ footer p { font-size: 0.82rem; color: var(--muted); }
   .pricing-grid   { grid-template-columns: 1fr; max-width: 420px; }
   .pricing-grid-two { max-width: 420px; }
   .custom-plan { align-items: stretch; flex-direction: column; max-width: 420px; }
+  .pricing-offer-layout { grid-template-columns: 1fr; max-width: 520px; }
+  .pricing-offer-layout .custom-plan { position: static; }
   .demos-grid     { grid-template-columns: 1fr; }
   .contact-layout { grid-template-columns: 1fr; gap: 3rem; }
   .estimator-layout { grid-template-columns: 1fr; }
   .estimator-summary { position: static; }
+  .custom-features-cta { align-items: flex-start; flex-direction: column; }
   .hero-stats     { gap: 1.2rem; }
 }
 

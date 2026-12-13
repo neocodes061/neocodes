@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Packages &amp; Custom Estimates | NeoCodes Launch</title>
-  <meta name="description" content="Compare website design packages for local businesses in India and build a custom quote with live pricing and delivery estimates.">
+  <title>Website Package &amp; Custom Estimates | NeoCodes Launch</title>
+  <meta name="description" content="See the ₹2,999 lightweight website package or create a custom estimate for pages, integrations and payment setup.">
   <meta name="theme-color" content="#0a0a0f">
   <meta name="robots" content="index, follow">
   <meta name="googlebot" content="index, follow">
   <link rel="canonical" href="https://neocodeslaunch.in/pricing.html">
-  <meta property="og:title" content="Website Packages &amp; Custom Estimates | NeoCodes Launch">
-  <meta property="og:description" content="Compare website packages and configure your custom website estimate for your business.">
+  <meta property="og:title" content="Website Package &amp; Custom Estimates | NeoCodes Launch">
+  <meta property="og:description" content="See the ₹2,999 website package and configure a custom website estimate for your business.">
   <meta property="og:url" content="https://neocodeslaunch.in/pricing.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NeoCodes Launch">
@@ -18,8 +18,8 @@
   <meta property="og:image" content="https://neocodeslaunch.in/neocodes.png">
   <meta property="og:image:alt" content="NeoCodes Launch logo">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Website Packages &amp; Custom Estimates | NeoCodes Launch">
-  <meta name="twitter:description" content="Compare website packages and configure your custom website estimate for your business.">
+  <meta name="twitter:title" content="Website Package &amp; Custom Estimates | NeoCodes Launch">
+  <meta name="twitter:description" content="See the ₹2,999 website package and configure a custom website estimate for your business.">
   <meta name="twitter:image" content="https://neocodeslaunch.in/neocodes.png">
   <link rel="icon" href="neocodes.png" type="image/png">
   <link rel="apple-touch-icon" href="neocodes.png">
@@ -32,54 +32,56 @@
   <link rel="stylesheet" href="package.css">
 </head>
 <body>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="pricing.html" aria-current="page">Pricing</a>
+    <a href="index.html#templates">Templates</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="index.html#contact" class="mobile-cta">Get a Website →</a>
+  </div>
   <nav>
-    <a href="index.html" class="logo" aria-label="NeoCodes Launch home"><img src="neocodes.png" alt="" class="logo-mark" width="40" height="40"><span class="logo-wordmark">Neo<span>Codes</span> Launch</span></a>
+    <a href="index.html" class="logo" aria-label="NeoCodes Launch home"><img src="neocodes.png" alt="NeoCodes Launch logo" class="logo-mark" width="40" height="40"><span class="logo-wordmark">Neo<span>Codes</span> Launch</span></a>
     <div class="nav-links">
       <a href="index.html#how-it-works">How It Works</a>
       <a href="pricing.html" aria-current="page">Pricing</a>
       <a href="index.html#templates">Templates</a>
       <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
     </div>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-controls="mobileNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html#contact" class="nav-cta">Get a Website →</a>
   </nav>
 
   <main class="package-page pricing-page">
     <div class="pricing-page-header">
       <div class="section-tag">Pricing</div>
-      <h1>Simple, Transparent Website Packages for Local Businesses</h1>
-      <p>No hidden costs. No confusing tech jargon. Just a fast, professional website that gets you customers.</p>
+      <h1>One Simple Website Package for Local Businesses</h1>
+      <p>Start with a lightweight ₹2,999 website, or build a custom estimate for the pages and integrations your business needs.</p>
     </div>
 
-    <nav class="package-switcher" id="packageSwitcher" aria-label="Website packages"></nav>
-
-    <p class="pricing-disclaimer">Prices exclude domain and hosting fees (paid directly by client). No GST applicable (not registered).</p>
-
-    <div class="package-details-layout">
-      <div class="package-details-list" id="packageDetailsList"></div>
-
-      <aside class="breakdown-card" id="breakdownCard">
-        <div class="breakdown-label">Price breakdown</div>
-        <div class="breakdown-package">
-          <span id="breakdownName"></span>
-          <strong id="breakdownPrice"></strong>
+    <div class="pricing-offer-layout">
+      <div class="pricing-grid package-pricing-grid" id="pricingCards" aria-live="polite"></div>
+      <aside class="custom-plan package-custom-plan">
+        <div>
+          <h2>Let's Talk — Custom Website</h2>
+          <p>Need more pages, integrations or a tailored design? Build a custom estimate below.</p>
         </div>
-        <dl>
-          <div><dt>Project</dt><dd id="breakdownScope"></dd></div>
-          <div><dt>Timeline</dt><dd id="breakdownTimeline"></dd></div>
-        </dl>
-        <p>Domain and hosting fees are paid directly by the client.</p>
-        <a id="breakdownAction" href="#" class="btn-tier"></a>
+        <a href="#lets-talk" class="btn-tier">Build a custom estimate →</a>
       </aside>
     </div>
-    <a class="package-custom-link standalone-custom-link" href="#lets-talk">Need a custom build? Create a live estimate →</a>
+    <p class="pricing-disclaimer">Prices exclude domain, hosting and third-party service fees, paid directly by the client. NeoCodes Launch is not GST registered.</p>
   </main>
 
   <section class="estimator-section" id="lets-talk">
     <div class="section-tag">Let’s Talk</div>
-    <div class="section-heading">Build your custom website estimate</div>
+    <h2 class="section-heading">Build your custom website estimate</h2>
     <p class="section-sub">Choose the pages and add-ons you need. Your estimate updates instantly.</p>
     <div class="estimator-layout">
       <div class="estimator-configurator">
-        <h3>Configure your website</h3>
+        <h3>Configure your lightweight website</h3>
         <div class="estimator-base" id="estimatorBase"></div>
         <div id="estimatorPages"></div>
         <div>
@@ -113,13 +115,28 @@
     </div>
   </section>
 
+  <section class="custom-features-cta">
+    <div>
+      <h2>Need more features or customizations?</h2>
+      <p>Tell us what your business needs and we’ll discuss a tailored solution.</p>
+    </div>
+    <a href="index.html#contact" class="btn-primary">Contact Us →</a>
+  </section>
+
   <script src="js/pricing-config.js" defer></script>
   <script src="js/estimator.js" defer></script>
   <script src="main.js" defer></script>
+  <script src="js/site.js" defer></script>
   <footer>
-    <a href="index.html" class="logo" aria-label="NeoCodes Launch home"><img src="neocodes.png" alt="" class="logo-mark" width="40" height="40"><span class="logo-wordmark">Neo<span>Codes</span> Launch</span></a>
+    <a href="index.html" class="logo" aria-label="NeoCodes Launch home"><img src="neocodes.png" alt="NeoCodes Launch logo" class="logo-mark" width="40" height="40"><span class="logo-wordmark">Neo<span>Codes</span> Launch</span></a>
+    <div class="social-links footer-social-links" aria-label="Contact links">
+      <a href="https://wa.me/919831756788" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.25a8.7 8.7 0 0 0-7.5 13.1L3.5 20.5l4.3-1.1A8.7 8.7 0 1 0 12 3.25Z"/><path d="M9 8.5c.3-.5.6-.5.9-.5.2 0 .4 0 .6.4l.8 1.7c.1.3.1.5-.1.7l-.6.7c-.2.2-.2.4-.1.6.4.7 1.4 1.7 2.2 2.1.3.2.5.2.7-.1l.8-.9c.2-.2.4-.3.7-.2l1.6.8c.3.2.4.3.4.5 0 .3-.2.8-.5 1.1-.4.4-1 .6-1.6.5-1.3-.2-2.7-1-3.9-2.1s-2.1-2.5-2.3-3.7c-.1-.6.1-1.3.5-1.7Z"/></svg></a>
+      <a href="https://www.instagram.com/neocodes06/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.5" cy="6.5" r=".7"/></svg></a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=codesneo13%40gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+    </div>
     <p>© 2026 NeoCodes Launch</p>
     <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    <button class="cookie-settings" type="button" data-cookie-settings>Cookie settings</button>
   </footer>
 </body>
 </html>
