@@ -20,7 +20,7 @@ window.PRICING_CONFIG = {
         "sitemap.xml & robots.txt configuration"
       ],
       excluded: [
-        "No contact forms or Google Maps embed"
+        ""
       ]
     }
   ],
