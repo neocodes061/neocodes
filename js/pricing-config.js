@@ -19,9 +19,9 @@ window.PRICING_CONFIG = {
         "Google Search Console setup & indexing",
         "sitemap.xml & robots.txt configuration"
       ],
-      excluded: [
-        ""
-      ]
+      // excluded: [
+      //   "No contact forms or Google Maps embed"
+      // ]
     }
   ],
   estimator: {
