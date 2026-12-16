@@ -1,0 +1,11 @@
+{
+    // "$schema": "node_modules/wrangler/config-schema.json", only needed for dynamic sites with backend logic and custom variables!
+    "name": "neocodes",
+    "compatibility_date": "2026-12-10",
+    "observability": {
+        "enabled": true
+    },
+    "assets": {
+        "directory": "."
+    }
+}
