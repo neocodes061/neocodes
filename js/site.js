@@ -87,9 +87,9 @@ contactMenu.innerHTML = `
 `;
 contactMenu.querySelector('summary').append(createContactIcon('whatsapp'));
 const contactDestinations = [
-  { name: 'WhatsApp', href: 'https://wa.me/919831756788', icon: 'whatsapp', external: true },
+  { name: 'WhatsApp', href: 'https://wa.me/916292109200', icon: 'whatsapp', external: true },
   { name: 'Instagram', href: 'https://www.instagram.com/neocodes06/', icon: 'instagram', external: true },
-  { name: 'Email', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=codesneo13%40gmail.com', icon: 'email' }
+  { name: 'Email', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=neocodeslaunch%40gmail.com', icon: 'email' }
 ];
 
 contactDestinations.forEach(({ name, href, icon, external }) => {

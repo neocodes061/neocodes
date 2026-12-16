@@ -1,6 +1,6 @@
 window.PRICING_CONFIG = {
   currency: "₹",
-  whatsappNumber: "919831756788",
+  whatsappNumber: "916292109200",
   packages: [
     {
       id: "starter",
