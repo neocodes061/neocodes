@@ -121,7 +121,8 @@ if (contactSection || siteFooter) {
   if (siteFooter) contactObserver.observe(siteFooter);
 }
 
-const analyticsId = 'G-45PWW00B7Z';
+
+const analyticsId = 'G-CJ7W13DEXR';
 const consentKey = 'neocodes-analytics-consent';
 const analyticsDisabledFlag = `ga-disable-${analyticsId}`;
 const deniedConsent = {
@@ -138,6 +139,11 @@ const grantedConsent = {
 };
 
 window[analyticsDisabledFlag] = true;
+window.dataLayer = window.dataLayer || [];
+window.gtag = window.gtag || function gtag() {
+  window.dataLayer.push(arguments);
+};
+window.gtag('consent', 'default', deniedConsent);
 
 const cookieBanner = document.createElement('section');
 cookieBanner.className = 'cookie-banner';
@@ -146,6 +152,7 @@ cookieBanner.setAttribute('aria-label', 'Cookie consent');
 cookieBanner.hidden = true;
 
 const cookieMessage = document.createElement('p');
+cookieMessage.className = 'cookie-message';
 cookieMessage.append(
   document.createTextNode('This site uses Google Analytics cookies to understand site visits. Analytics stays off unless you accept. '),
   Object.assign(document.createElement('a'), { href: 'privacy.html', textContent: 'Read the Privacy Policy.' })
@@ -203,32 +210,16 @@ const clearAnalyticsCookies = () => {
 
 let analyticsLoaded = false;
 const enableAnalytics = () => {
-  if (analyticsLoaded) {
-    window[analyticsDisabledFlag] = false;
-    if (typeof window.gtag === 'function') {
-      window.gtag('consent', 'update', grantedConsent);
-    }
-    return;
-  }
-  analyticsLoaded = true;
   window[analyticsDisabledFlag] = false;
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function gtag() {
-    window.dataLayer.push(arguments);
-  };
-  window.gtag('consent', 'default', deniedConsent);
   window.gtag('consent', 'update', grantedConsent);
-  window.gtag('js', new Date());
+  if (analyticsLoaded) return;
+  analyticsLoaded = true;
   window.gtag('config', analyticsId);
-
-  const analyticsScript = document.createElement('script');
-  analyticsScript.async = true;
-  analyticsScript.src = `https://www.googletagmanager.com/gtag/js?id=${analyticsId}`;
-  document.head.append(analyticsScript);
 };
 
 const disableAnalytics = () => {
   window[analyticsDisabledFlag] = true;
+  window.gtag('consent', 'update', deniedConsent);
   clearAnalyticsCookies();
 };
 
