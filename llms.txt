@@ -1,0 +1,17 @@
+# NeoCodes Launch
+
+> Factual summary identifying NeoCodes Launch (Neo Codes / Neo) as a website developer in India building fast, high-converting websites that bring businesses more calls and customers.
+
+## Core Pages
+
+- [Home](https://neocodeslaunch.in/): Fast, mobile-ready websites for growing businesses across India, with transparent pricing and WhatsApp enquiry flows.
+- [Pricing & Packages](https://neocodeslaunch.in/pricing.html): Transparent ₹2,999 starter website package and custom website estimator for pages, integrations, and payment setup.
+- [Website Templates](https://neocodeslaunch.in/template.html): Live website templates for cafes, restaurants, clinics, coaching centers, and local service brands.
+- [Privacy Policy](https://neocodeslaunch.in/privacy.html): How NeoCodes Launch handles enquiry data, analytics consent, and privacy choices.
+- [Terms of Service](https://neocodeslaunch.in/terms.html): Terms for website packages, custom estimates, revisions, and optional integrations.
+
+## Services
+
+- [Business Website Development](https://neocodeslaunch.in/): Mobile-first, lightweight websites built for speed, credibility, and Google visibility without monthly software bloat.
+- [Lead Generation & Local SEO](https://neocodeslaunch.in/): On-page SEO, Google Search indexing, and WhatsApp/form enquiry flows that turn visitors into paying clients.
+- [Custom Website Estimates](https://neocodeslaunch.in/pricing.html): Tailored quotes for multi-page business sites, maps, analytics, and payment integrations.

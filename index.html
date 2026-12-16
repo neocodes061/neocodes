@@ -4,57 +4,134 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- HTTPS Redirect Guard -->
+  <script>if(location.protocol==="http:"&&location.hostname!=="localhost"&&location.hostname!=="127.0.0.1"){location.replace("https://"+location.host+location.pathname+location.search+location.hash);}</script>
+
   <!-- Primary SEO -->
-  <title>Website Design for Small Businesses in India | NeoCodes Launch</title>
-  <meta name="description" content="Fast, mobile-ready websites for small businesses across India. Explore the ₹2,999 website offer, SEO setup and custom estimates from NeoCodes Launch." />
+  <title>Websites That Bring More Customers | NeoCodes Launch</title>
+  <meta name="description" content="Losing customers to an outdated or missing website? NeoCodes Launch builds fast, credible websites that turn visitors into paying clients." />
   <meta name="theme-color" content="#0a0a0f" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Website Design for Small Businesses in India | NeoCodes Launch" />
-  <meta property="og:description" content="Fast, mobile-ready websites for small businesses across India, with SEO setup and a ₹2,999 offer plus custom estimates." />
+  <meta property="og:title" content="Websites That Bring More Customers | NeoCodes Launch" />
+  <meta property="og:description" content="Losing customers to an outdated or missing website? NeoCodes Launch builds fast, credible websites that turn visitors into paying clients." />
   <meta property="og:url" content="https://neocodeslaunch.in/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="NeoCodes Launch" />
-  <meta property="og:image" content="https://neocodeslaunch.in/neocodes.png" />
-  <meta property="og:image:alt" content="NeoCodes Launch logo" />
+  <meta property="og:image" content="https://neocodeslaunch.in/assets/og-preview.png" />
+  <meta property="og:image:secure_url" content="https://neocodeslaunch.in/assets/og-preview.png" />
   <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="NeoCodes Launch — Websites That Bring More Customers" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Website Design for Small Businesses in India | NeoCodes Launch" />
-  <meta name="twitter:description" content="Fast, mobile-ready websites for small businesses across India, with SEO setup and a ₹2,999 offer plus custom estimates." />
-  <meta name="twitter:image" content="https://neocodeslaunch.in/neocodes.png" />
+  <meta name="twitter:title" content="Websites That Bring More Customers | NeoCodes Launch" />
+  <meta name="twitter:description" content="Losing customers to an outdated or missing website? NeoCodes Launch builds fast, credible websites that turn visitors into paying clients." />
+  <meta name="twitter:image" content="https://neocodeslaunch.in/assets/og-preview.png" />
 
   <!-- Indexing -->
   <meta name="robots" content="index, follow" />
   <meta name="googlebot" content="index, follow" />
 
-  <!-- Canonical -->
+  <!-- Canonical & Icons -->
   <link rel="canonical" href="https://neocodeslaunch.in/" />
-  <link rel="icon" href="neocodes.png" type="image/png" />
-  <link rel="apple-touch-icon" href="neocodes.png" />
+  <link rel="icon" href="https://neocodeslaunch.in/neocodes.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="https://neocodeslaunch.in/neocodes.png" />
 
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "NeoCodes Launch",
-      "url": "https://neocodeslaunch.in/",
-      "logo": "https://neocodeslaunch.in/neocodes.png",
-      "image": "https://neocodeslaunch.in/neocodes.png",
-      "telephone": "+919831756788",
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      },
-      "description": "Mobile-ready website design and development, SEO setup, and custom website estimates for small businesses in India."
+      "@graph": [
+        {
+          "@type": ["ProfessionalService", "Organization"],
+          "@id": "https://neocodeslaunch.in/#organization",
+          "name": "NeoCodes Launch",
+          "legalName": "NeoCodes Launch",
+          "alternateName": ["Neo Codes Launch", "Neo Codes", "NeoCodes", "Neo", "Neo Web Developer"],
+          "url": "https://neocodeslaunch.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://neocodeslaunch.in/neocodes.png",
+            "width": 684,
+            "height": 684
+          },
+          "image": "https://neocodeslaunch.in/assets/og-preview.png",
+          "description": "Fast, mobile-ready websites that bring businesses more calls, enquiries, and paying customers.",
+          "disambiguatingDescription": "Indian web design and website development studio for businesses, clinics, coaching centers, and service brands.",
+          "knowsAbout": ["Website Development", "Web Design", "Website Developer Services", "On-Page SEO", "Local SEO", "Lead Generation Websites"],
+          "areaServed": ["Kolkata", "West Bengal", "India"],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+919831756788",
+            "contactType": "customer service",
+            "availableLanguage": ["English", "Hindi", "Bengali"]
+          },
+          "sameAs": [
+            "https://www.instagram.com/neocodes06/",
+            "https://wa.me/919831756788"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://neocodeslaunch.in/#website",
+          "name": "NeoCodes Launch",
+          "alternateName": ["Neo Codes", "NeoCodes", "Neo"],
+          "url": "https://neocodeslaunch.in/",
+          "publisher": { "@id": "https://neocodeslaunch.in/#organization" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://neocodeslaunch.in/#webpage",
+          "url": "https://neocodeslaunch.in/",
+          "name": "Websites That Bring More Customers | NeoCodes Launch",
+          "description": "Losing customers to an outdated or missing website? NeoCodes Launch builds fast, credible websites that turn visitors into paying clients.",
+          "isPartOf": { "@id": "https://neocodeslaunch.in/#website" },
+          "about": { "@id": "https://neocodeslaunch.in/#organization" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://neocodeslaunch.in/" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How fast can NeoCodes Launch build my business website?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most starter business websites are designed, built, and launched within 3 days."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to pay monthly software fees?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. NeoCodes Launch builds lightweight, fast websites without costly monthly software bloat."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
 
-  <!-- Fonts -->
+  <!-- Performance & Preconnect -->
+  <link rel="dns-prefetch" href="https://wa.me" />
+  <link rel="preconnect" href="https://wa.me" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="css/base.css" as="style" />
+  <link rel="preload" href="css/layout.css" as="style" />
+  <link rel="preload" href="css/components.css" as="style" />
+  <link rel="prefetch" href="pricing.html" as="document" />
+  <link rel="prefetch" href="template.html" as="document" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" />
 
   <!-- Stylesheets -->
@@ -105,7 +182,7 @@
       <span class="line2">Is your business there?</span>
     </h1>
     <p class="hero-sub">
-      We build fast, mobile-ready websites for small businesses across India — so customers find you on Google, not just JustDial.
+      We build fast, mobile-ready websites for growing businesses across India — so customers find you on Google, not just JustDial.
     </p>
     <div class="hero-actions">
       <a href="pricing.html" class="btn-primary">See Packages →</a>
@@ -228,8 +305,8 @@
   <div class="about-grid">
     <div class="about-text">
           <h2 class="section-heading">Built for local businesses that need a fast, professional website</h2>
-          <p class="section-sub">NeoCodes Launch is a solo web development service based in West Bengal, India. We build lightweight websites with no bloat, and add integrations when they support your business.</p>
-          <p class="about-body">The goal is simple: deliver clean, fast websites for small businesses without costly monthly software or unnecessary complexity. Enquiries, maps, analytics and payment services can be added as optional integrations, with third-party accounts and fees handled separately.</p>
+          <p class="section-sub">NeoCodes Launch (also known as Neo Codes) is a dedicated website developer in West Bengal, India. We build lightweight websites with no bloat, and add integrations when they support your business.</p>
+          <p class="about-body">The goal is simple: deliver clean, fast websites for growing businesses without costly monthly software or unnecessary complexity. Enquiries, maps, analytics and payment services can be added as optional integrations, with third-party accounts and fees handled separately.</p>
     </div>
     <div class="about-cards">
       <div class="about-card">
@@ -315,7 +392,7 @@
     <a href="https://www.instagram.com/neocodes06/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.5" cy="6.5" r=".7"/></svg></a>
     <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=codesneo13%40gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
   </div>
-  <p>© 2026 NeoCodes Launch</p>
+  <p>© 2026 NeoCodes Launch (Neo Codes) · Website Developer</p>
   <p style="font-size:0.78rem; color:var(--muted);"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
   <button class="cookie-settings" type="button" data-cookie-settings>Cookie settings</button>
 </footer>
